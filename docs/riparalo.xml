@@ -24,52 +24,6 @@
         </variants>
     </product>
     <product>
-        <ID>15756759859534</ID>
-        <name>Samsung Galaxy S24 Plus Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S24 Plus ricondizionato&lt;/strong&gt; – Galaxy AI e chip Snapdragon 8 Gen 3 nel flagship Samsung dal grande display da 6,7 polliciSamsung Galaxy S24+ ricondizionato – Galaxy AI e chip Snapdragon 8 Gen 3 nel flagship Samsung dal grande display da 6,7 pollici Scopri il Samsung Galaxy S24+ ricondizionato: lo smartphone Android di fascia alta del 2024 con display Dynamic AMOLED 2X da 6,7 pollici, chip Snapdragon 8 Gen 3 ottimizzato per Samsung, Galaxy AI integrata e ricarica rapida cablata da 45W. Certificato e testato, offre prestazioni flagship in un formato generoso e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s24-plus</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S24plusblack-1.jpg?v=1780306201</imageURL>
-        <categories>Samsung Galaxy S24</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S24 Plus Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59757535428942</ID>
-                <sku/>
-                <price>519.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero Onice</color>
-                <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15837640655182</ID>
-        <name>Samsung Galaxy S25 FE Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S25 FE ricondizionato &lt;/strong&gt;– Galaxy AI, chip Exynos 2400 e batteria da 4.900 mAh per il flagship accessibile del 2025 Scopri il Samsung Galaxy S25 FE ricondizionato: lo smartphone Android che porta l'esperienza flagship Samsung a un prezzo più accessibile, con chip Exynos 2400, display Dynamic AMOLED 2X da 6,7 pollici, tripla fotocamera con zoom ottico 3x e Galaxy AI integrata. Certificato e testato, è la scelta intelligente per chi vuole il meglio di Samsung senza compromessi, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s25-fe</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamsungS25FEbluglaciale-1.jpg?v=1793780959</imageURL>
-        <categories>Samsung Galaxy S25</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S25 FE Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>60033606123854</ID>
-                <sku/>
-                <price>559.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Jetblack</color>
-                <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15738108182862</ID>
         <name>Apple iPhone 14 Pro Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Scopri l'Apple iPhone 14 ricondizionato: &lt;/strong&gt;uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A16 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.&lt;/p&gt;</description>
@@ -304,17 +258,6 @@
                 <color>Marble Gray</color>
                 <memoria>128GB</memoria>
             </variant>
-            <variant>
-                <ID>59759888302414</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Viola Cobalto</color>
-                <memoria>256GB</memoria>
-            </variant>
         </variants>
     </product>
     <product>
@@ -358,6 +301,17 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Nero</color>
+                <memoria>512GB</memoria>
+            </variant>
+            <variant>
+                <ID>59797404942670</ID>
+                <sku/>
+                <price>819.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanium Jetblack</color>
                 <memoria>512GB</memoria>
             </variant>
             <variant>
@@ -539,29 +493,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Azzurro Cielo</color>
-                <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15851056267598</ID>
-        <name>Samsung Galaxy S23 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 ricondizionato &lt;/strong&gt;– Prestazioni flagship con chip Snapdragon 8 Gen 2 e fotocamera da 50 MPSamsung Galaxy S23 ricondizionato – Prestazioni flagship con chip Snapdragon 8 Gen 2 e fotocamera da 50 MP Scopri il Samsung Galaxy S23 ricondizionato: lo smartphone Android di punta del 2023 con il potente chip Snapdragon 8 Gen 2 ottimizzato per Samsung, display Dynamic AMOLED 2X da 6,1 pollici e sistema fotografico avanzato con fotocamera principale da 50 MP. Certificato e testato, offre prestazioni eccellenti in un form factor compatto e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s23</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S23green-1.jpg?v=1780320213</imageURL>
-        <categories>Samsung Galaxy S23</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S23 Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59759887810894</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero Phantom</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
@@ -1081,29 +1012,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Bianco</color>
-                <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>16054733930830</ID>
-        <name>Samsung Galaxy Z Fold8 Ultra Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy Z Fold8 Ultra 5G ricondizionato&lt;/strong&gt; – Il pieghevole più avanzato di Samsung con display interno da 8 pollici, fotocamera da 200 MP e chip Snapdragon 8 Elite Gen 5 Scopri il Samsung Galaxy Z Fold8 Ultra 5G ricondizionato: il top di gamma assoluto della lineup pieghevole Samsung del 2026, con display interno Dynamic AMOLED 2X da 8 pollici, fotocamera principale da 200 MP, chip Snapdragon 8 Elite Gen 5 e batteria da 5.000 mAh con ricarica a doppio circuito da 45W. Certificato e testato, rappresenta il massimo della tecnologia pieghevole Samsung disponibile a un prezzo conveniente e in ottica sostenibile. &lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-z-fold8-ultra</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/GalaxyZfold8ultraverde-2.jpg?v=1789388668</imageURL>
-        <categories>Samsung Galaxy Z Fold 8</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy Z Fold8 Ultra Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>60794566803790</ID>
-                <sku/>
-                <price>1459.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Grafite</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
