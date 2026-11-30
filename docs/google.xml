@@ -6,6 +6,33 @@
     <description>Feed prodotti ricondizionati per Google Merchant Center</description>
     
     <item>
+      <g:id>shopify_ZZ_16294853804366_61824761037134</g:id>
+      <g:item_group_id>16294853804366</g:item_group_id>
+      <title>Apple MacBook Air 2023 M2 Apple M2 (GPU 10-core) 256GB Ricondizionato Premium Grigio Siderale - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple MacBook Air 15" M2 2023 ricondizionato – Chip M2 con GPU 10-core, display Liquid Retina da 15,3" e fino a 18 ore di autonomia Scopri l'Apple MacBook Air 15" M2 ricondizionato: un notebook certificato e testato con un ampio schermo in un corpo sottile e leggero. Il chip Apple M2 con CPU 8-core e GPU 10-core, il display Liquid Retina da 15,3 pollici e il design senza ventola lo rendono veloce e silenzioso per lavoro, studio e creatività. In più hai fino a 18 ore di autonomia e un prezzo conveniente, con un acquisto più sostenibile.</description>
+      <link>https://www.riparalo.com/products/applemacbook-air-2023-m2-apple-m2-gpu-10-core?variant=61824761037134</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/Macbookair2023-1.jpg?v=1796051145</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>1029.00 EUR</g:price>
+      <g:brand>Riparalo Store</g:brand>
+      <g:color>Grigio Siderale</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>1000-plus</g:custom_label_0>
+      <g:custom_label_1>macbook</g:custom_label_1>
+      <g:custom_label_2>Apple MacBook Air 2023 M2 Apple M2 (GPU 10-core)</g:custom_label_2>
+    </item>
+    <item>
       <g:id>shopify_ZZ_15738108182862_59757524681038</g:id>
       <g:item_group_id>15738108182862</g:item_group_id>
       <title>Apple iPhone 14 Pro 128GB Ricondizionato Premium Viola Scuro - Batteria Nuova</title>
@@ -58,33 +85,6 @@
       <g:custom_label_0>400-599</g:custom_label_0>
       <g:custom_label_1>iphone-pro</g:custom_label_1>
       <g:custom_label_2>Apple iPhone 14 Pro</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15738164347214_59757517963598</g:id>
-      <g:item_group_id>15738164347214</g:item_group_id>
-      <title>Apple iPhone 12 Pro 256GB Ricondizionato Premium Blu Pacifico - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Scopri l'Apple iPhone 12 Pro ricondizionato : il primo iPhone con scanner LiDAR, scocca in acciaio inossidabile e sistema a tripla fotocamera professionale con supporto ProRAW. Certificato e testato, abbina il potente chip A14 Bionic a funzionalità fotografiche avanzate e connettività 5G, il tutto disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-12-pro?variant=59757517963598</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone12Problu-1.jpg?v=1780478100</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>419.00 EUR</g:price>
-      <g:brand>Apple</g:brand>
-      <g:color>Blu Pacifico</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>400-599</g:custom_label_0>
-      <g:custom_label_1>iphone-pro</g:custom_label_1>
-      <g:custom_label_2>Apple iPhone 12 Pro</g:custom_label_2>
     </item>
     <item>
       <g:id>shopify_ZZ_15837640622414_59708110471502</g:id>
@@ -632,7 +632,7 @@
       <title>Samsung Galaxy S26 Ultra 512GB Ricondizionato Premium Azzurro Cielo - Batteria Nuova</title>
       <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S26 Ultra ricondizionato – Privacy Display integrato, fotocamera da 200 MP con apertura ƒ/1.4 e chip Snapdragon 8 Elite Gen 5 per il flagship definitivo del 2026Scopri il Samsung Galaxy S26 Ultra ricondizionato: il top di gamma Samsung del 2026 con il rivoluzionario Privacy Display integrato, primo nel mondo mobile, fotocamera principale da 200 MP con apertura ƒ/1.4 per il 47% di luce in più rispetto alla generazione precedente, chip Snapdragon 8 Elite Gen 5 e S Pen integrata. Certificato e testato, ridefinisce lo standard dei flagship Android con funzionalità esclusive e Galaxy AI di nuova generazione, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
       <link>https://www.riparalo.com/products/samsung-galaxy-s26-ultra?variant=61839997239630</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S26Ultra_nero-1.jpg?v=1793277735</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S26Ultrablu-1.jpg?v=1796028376</g:image_link>
       <g:condition>refurbished</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>1039.00 EUR</g:price>
@@ -659,7 +659,7 @@
       <title>Samsung Galaxy S26 Ultra 256GB Ricondizionato Premium Azzurro Cielo - Batteria Nuova</title>
       <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S26 Ultra ricondizionato – Privacy Display integrato, fotocamera da 200 MP con apertura ƒ/1.4 e chip Snapdragon 8 Elite Gen 5 per il flagship definitivo del 2026Scopri il Samsung Galaxy S26 Ultra ricondizionato: il top di gamma Samsung del 2026 con il rivoluzionario Privacy Display integrato, primo nel mondo mobile, fotocamera principale da 200 MP con apertura ƒ/1.4 per il 47% di luce in più rispetto alla generazione precedente, chip Snapdragon 8 Elite Gen 5 e S Pen integrata. Certificato e testato, ridefinisce lo standard dei flagship Android con funzionalità esclusive e Galaxy AI di nuova generazione, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
       <link>https://www.riparalo.com/products/samsung-galaxy-s26-ultra?variant=61839997272398</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S26Ultra_nero-1.jpg?v=1793277735</g:image_link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S26Ultrablu-1.jpg?v=1796028376</g:image_link>
       <g:condition>refurbished</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>929.00 EUR</g:price>
