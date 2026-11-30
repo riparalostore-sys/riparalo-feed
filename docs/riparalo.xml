@@ -1,6 +1,29 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
+        <ID>16294853804366</ID>
+        <name>Apple MacBook Air 2023 M2 Apple M2 (GPU 10-core) Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple MacBook Air 15" M2 2023 ricondizionato &lt;/strong&gt;– Chip M2 con GPU 10-core, display Liquid Retina da 15,3" e fino a 18 ore di autonomia Scopri l'Apple MacBook Air 15" M2 ricondizionato: un notebook certificato e testato con un ampio schermo in un corpo sottile e leggero. Il chip Apple M2 con CPU 8-core e GPU 10-core, il display Liquid Retina da 15,3 pollici e il design senza ventola lo rendono veloce e silenzioso per lavoro, studio e creatività. In più hai fino a 18 ore di autonomia e un prezzo conveniente, con un acquisto più sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/applemacbook-air-2023-m2-apple-m2-gpu-10-core</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/Macbookair2023-1.jpg?v=1796051145</imageURL>
+        <categories>MacBook</categories>
+        <brand>Riparalo Store</brand>
+        <model>Apple MacBook Air 2023 M2 Apple M2 (GPU 10-core) Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>61824761037134</ID>
+                <sku/>
+                <price>1029.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Grigio Siderale</color>
+                <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
         <ID>15738108182862</ID>
         <name>Apple iPhone 14 Pro Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Scopri l'Apple iPhone 14 ricondizionato: &lt;/strong&gt;uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A16 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.&lt;/p&gt;</description>
