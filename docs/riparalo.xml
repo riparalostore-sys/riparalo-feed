@@ -1,6 +1,52 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
+        <ID>15837640622414</ID>
+        <name>Samsung Galaxy S25 Edge Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S25 Edge ricondizionato &lt;/strong&gt;– Il flagship Samsung più sottile di sempre con fotocamera da 200 MP e scocca in titanio da soli 5,8 mmScopri il Samsung Galaxy S25 Edge ricondizionato: il modello più sottile e leggero della gamma Galaxy S25, con scocca in titanio spessa appena 5,8 mm, fotocamera principale da 200 MP mutuata dal Galaxy S25 Ultra, chip Snapdragon 8 Elite e display Dynamic AMOLED 2X da 6,7 pollici. Certificato e testato, ridefinisce il concetto di smartphone premium ultrasottile senza rinunciare alle prestazioni flagship, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-s25-edge</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamsungS25_nero-3.jpg?v=1791882200</imageURL>
+        <categories>Samsung Galaxy S25</categories>
+        <brand>Samsung</brand>
+        <model>Samsung Galaxy S25 Edge Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59708110471502</ID>
+                <sku/>
+                <price>569.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanium Icyblue</color>
+                <memoria>512GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15851056431438</ID>
+        <name>Samsung Galaxy S24 Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S24 ricondizionato&lt;/strong&gt; – Galaxy AI e chip Snapdragon 8 Gen 3 nel flagship compatto del 2024. Samsung Galaxy S24 ricondizionato – Galaxy AI e chip Snapdragon 8 Gen 3 nel flagship compatto del 2024 Scopri il Samsung Galaxy S24 ricondizionato: lo smartphone Android di punta del 2024 in formato compatto, con il potente chip Snapdragon 8 Gen 3 ottimizzato per Samsung, Galaxy AI integrata per funzionalità di intelligenza artificiale avanzate e display Dynamic AMOLED 2X da 6,2 pollici con luminosità fino a 2600 nit. Certificato e testato, offre prestazioni flagship in un design tascabile e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-s24</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S24black-1.jpg?v=1780067338</imageURL>
+        <categories>Samsung Galaxy S24</categories>
+        <brand>Samsung</brand>
+        <model>Samsung Galaxy S24 Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59759888531790</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Giallo Ambra</color>
+                <memoria>128GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
         <ID>15837635969358</ID>
         <name>Samsung Galaxy S21 Ultra 5G Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S21 Ultra 5G ricondizionato &lt;/strong&gt;– Fotocamera da 108 MP con Space Zoom 100x, display QHD+ a 120 Hz e supporto S Pen Scopri il Samsung Galaxy S21 Ultra 5G ricondizionato: un top di gamma certificato e testato, pensato per chi cerca il massimo in fotografia e prestazioni senza spendere quanto per un nuovo. Ha il processore Exynos 2100 a 5 nm e un display Dynamic AMOLED 2X da 6,8 pollici QHD+ con refresh adattivo fino a 120 Hz. Il comparto fotografico è professionale, con sensore da 108 MP e doppio teleobiettivo fino a 100x. Compatibile con la S Pen e con il 5G, è una scelta di classe premium, conveniente e sostenibile. &lt;/p&gt;</description>
@@ -47,29 +93,6 @@
         </variants>
     </product>
     <product>
-        <ID>15837639180622</ID>
-        <name>Samsung Galaxy S23 FE Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 FE ricondizionato&lt;/strong&gt; – Tripla fotocamera da 50 MP e batteria da 4.500 mAh per il flagship Samsung più accessibile del 2023 Scopri il Samsung Galaxy S23 FE ricondizionato: lo smartphone Android che porta l'esperienza flagship Samsung a un prezzo più accessibile, con chip Exynos 2200, display Dynamic AMOLED 2X da 6,4 pollici, tripla fotocamera con zoom ottico 3x e tutte le funzionalità Galaxy AI. Certificato e testato, è la scelta ideale per chi vuole il meglio di Samsung senza rinunciare alla qualità, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s23-fe</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamsungS23FEverde-1.jpg?v=1793894123</imageURL>
-        <categories>Samsung Galaxy S23</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S23 FE Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59709033972046</ID>
-                <sku/>
-                <price>239.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Grafite</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15851056267598</ID>
         <name>Samsung Galaxy S23 Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 ricondizionato &lt;/strong&gt;– Prestazioni flagship con chip Snapdragon 8 Gen 2 e fotocamera da 50 MPSamsung Galaxy S23 ricondizionato – Prestazioni flagship con chip Snapdragon 8 Gen 2 e fotocamera da 50 MP Scopri il Samsung Galaxy S23 ricondizionato: lo smartphone Android di punta del 2023 con il potente chip Snapdragon 8 Gen 2 ottimizzato per Samsung, display Dynamic AMOLED 2X da 6,1 pollici e sistema fotografico avanzato con fotocamera principale da 50 MP. Certificato e testato, offre prestazioni eccellenti in un form factor compatto e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -88,6 +111,17 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Lavanda</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
+                <ID>59759887548750</ID>
+                <sku/>
+                <price>369.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Phantom</color>
                 <memoria>128GB</memoria>
             </variant>
         </variants>
@@ -116,40 +150,6 @@
         </variants>
     </product>
     <product>
-        <ID>15738108182862</ID>
-        <name>Apple iPhone 14 Pro Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Scopri l'Apple iPhone 14 ricondizionato: &lt;/strong&gt;uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A16 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-14-pro</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14black-1_220c0dd5-c232-450a-adc9-fe34bd331f42.jpg?v=1780322755</imageURL>
-        <categories>Apple iPhone 14</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 14 Pro Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59757524681038</ID>
-                <sku/>
-                <price>499.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Viola Scuro</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59287639228750</ID>
-                <sku/>
-                <price>499.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Oro</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15850596925774</ID>
         <name>Samsung Galaxy S24 Ultra Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S24 Ultra ricondizionato&lt;/strong&gt; – Titanio, S Pen integrata e Galaxy AI per il flagship Android definitivo Scopri il Samsung Galaxy S24 Ultra ricondizionato: il top di gamma Samsung del 2024 con scocca in titanio di grado aerospaziale, S Pen integrata, chip Snapdragon 8 Gen 3 ottimizzato per Samsung e fotocamera principale da 200 MP. Certificato e testato, introduce Galaxy AI come sistema di intelligenza artificiale nativo per la produttività e la fotografia avanzata, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -169,6 +169,17 @@
                 <sale>No</sale>
                 <color>Titanio Nero</color>
                 <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59757538476366</ID>
+                <sku/>
+                <price>669.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Blu</color>
+                <memoria>512GB</memoria>
             </variant>
             <variant>
                 <ID>59757538410830</ID>
@@ -216,28 +227,6 @@
         <model>Samsung Galaxy S25 Ultra Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59757543883086</ID>
-                <sku/>
-                <price>769.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Grigio</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757543784782</ID>
-                <sku/>
-                <price>819.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Nero</color>
-                <memoria>512GB</memoria>
-            </variant>
-            <variant>
                 <ID>59797404942670</ID>
                 <sku/>
                 <price>819.00</price>
@@ -258,17 +247,6 @@
                 <sale>No</sale>
                 <color>Titanium Silverblue</color>
                 <memoria>512GB</memoria>
-            </variant>
-            <variant>
-                <ID>60233515008334</ID>
-                <sku/>
-                <price>769.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanium Silverblue</color>
-                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
@@ -314,29 +292,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Jetblack</color>
-                <memoria>512GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15837641146702</ID>
-        <name>Samsung Galaxy Z Flip 5 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy Z Flip5 5G ricondizionato&lt;/strong&gt; – Il pieghevole compatto con Flex Window da 3,4 pollici e cerniera senza gap per una chiusura completamente piattaScopri il Samsung Galaxy Z Flip5 5G ricondizionato: lo smartphone pieghevole a conchiglia di nuova generazione con il rivoluzionario Flex Window da 3,4 pollici, chip Snapdragon 8 Gen 2 e cerniera Flex Hinge senza gap per una chiusura completamente piatta. Certificato e testato, offre il massimo della portabilità senza rinunciare alle prestazioni flagship, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-z-flip-5</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/GalaxyZFlip5grigio-1.jpg?v=1780493167</imageURL>
-        <categories>Samsung Galaxy Z Flip 5</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy Z Flip 5 Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59707909275982</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Grafite</color>
                 <memoria>512GB</memoria>
             </variant>
         </variants>
@@ -432,40 +387,6 @@
         </variants>
     </product>
     <product>
-        <ID>15837627351374</ID>
-        <name>Apple iPhone 16 Plus Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 16 Plus ricondizionato &lt;/strong&gt;– Il grande display da 6,7 pollici con chip A18, Dynamic Island e autonomia record nella gamma iPhone 16 standard Scopri l'Apple iPhone 16 Plus ricondizionato: il modello dal grande formato della gamma iPhone 16, con display Super Retina XDR OLED da 6,7 pollici, chip A18, tasto Controllo fotocamera, Dynamic Island e la migliore autonomia mai offerta da un iPhone standard. Certificato e testato, è la scelta ideale per chi vuole un iPhone con grande schermo e lunga autonomia senza passare alla gamma Pro, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-16-plus</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone16plusblack-1.jpg?v=1780473059</imageURL>
-        <categories>Apple iPhone 16</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 16 Plus Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59695428043086</ID>
-                <sku/>
-                <price>669.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59711175524686</ID>
-                <sku/>
-                <price>669.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu Oltremare</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15837626696014</ID>
         <name>Apple iPhone 15 Plus Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 Plus ricondizionato&lt;/strong&gt; – Dynamic Island, USB-C e display da 6,7 pollici con autonomia record nella gamma iPhone 15 standard Scopri l'Apple iPhone 15 Plus ricondizionato: il modello dal grande formato della gamma iPhone 15, il primo della serie standard ad adottare Dynamic Island e connettore USB-C, con display Super Retina XDR OLED da 6,7 pollici, chip A16 Bionic e fotocamera principale da 48 MP. Certificato e testato, è la scelta ideale per chi vuole un iPhone con grande schermo e lunga autonomia senza passare alla gamma Pro, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -476,17 +397,6 @@
         <model>Apple iPhone 15 Plus Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59711257903438</ID>
-                <sku/>
-                <price>519.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
                 <ID>59711258100046</ID>
                 <sku/>
                 <price>519.00</price>
@@ -495,63 +405,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Rosa</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59711258198350</ID>
-                <sku/>
-                <price>519.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Giallo</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15722871161166</ID>
-        <name>Apple iPhone 15 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 ricondizionato&lt;/strong&gt; – Dynamic Island e USB-C per un'esperienza Apple moderna e conveniente Scopri l'Apple iPhone 15 ricondizionato: il primo iPhone della serie standard ad adottare il Dynamic Island e il connettore USB-C, insieme al potente chip A16 Bionic e a una fotocamera principale da 48 MP. Certificato e testato, rappresenta il punto di svolta nella gamma Apple standard, disponibile a un prezzo accessibile e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-15</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15black-1.jpg?v=1780308414</imageURL>
-        <categories>Apple iPhone 15</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 15 Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59287798513998</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Rosa</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15851055841614</ID>
-        <name>Samsung Galaxy S22 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;Samsung Galaxy S22 ricondizionato – Display Dynamic AMOLED 2X da 6,1 pollici, chip Exynos 2200 e tripla fotocamera da 50 MP per il flagship compatto del 2022Scopri il Samsung Galaxy S22 ricondizionato: lo smartphone Android di punta del 2022 in formato compatto, con il chip Exynos 2200 realizzato a 4 nanometri con GPU AMD, display Dynamic AMOLED 2X da 6,1 pollici con frequenza di aggiornamento adattiva a 120Hz e tripla fotocamera con sensore principale da 50 MP. Certificato e testato, offre prestazioni flagship in un design tascabile e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s22</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamungGalaxyS22nero-3.jpg?v=1783334126</imageURL>
-        <categories>Samsung Galaxy S22</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S22 Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59759882436942</ID>
-                <sku/>
-                <price>269.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero Phantom</color>
                 <memoria>128GB</memoria>
             </variant>
         </variants>
@@ -703,17 +556,6 @@
         <brand>Apple</brand>
         <model>Apple iPhone 15 Pro Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59305024160078</ID>
-                <sku/>
-                <price>619.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Nero</color>
-                <memoria>128GB</memoria>
-            </variant>
             <variant>
                 <ID>59292152004942</ID>
                 <sku/>
@@ -939,17 +781,6 @@
                 <memoria>256GB</memoria>
             </variant>
             <variant>
-                <ID>59956202209614</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Rosso</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
                 <ID>59871482675534</ID>
                 <sku/>
                 <price>419.00</price>
@@ -995,17 +826,6 @@
         <model>Apple iPhone 14 Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59757523403086</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
                 <ID>59287581917518</ID>
                 <sku/>
                 <price>419.00</price>
@@ -1015,17 +835,6 @@
                 <sale>No</sale>
                 <color>Viola</color>
                 <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59287581131086</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Mezzanotte</color>
-                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
