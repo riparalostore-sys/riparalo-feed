@@ -1,25 +1,36 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
-        <ID>15837640622414</ID>
-        <name>Samsung Galaxy S25 Edge Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S25 Edge ricondizionato &lt;/strong&gt;– Il flagship Samsung più sottile di sempre con fotocamera da 200 MP e scocca in titanio da soli 5,8 mmScopri il Samsung Galaxy S25 Edge ricondizionato: il modello più sottile e leggero della gamma Galaxy S25, con scocca in titanio spessa appena 5,8 mm, fotocamera principale da 200 MP mutuata dal Galaxy S25 Ultra, chip Snapdragon 8 Elite e display Dynamic AMOLED 2X da 6,7 pollici. Certificato e testato, ridefinisce il concetto di smartphone premium ultrasottile senza rinunciare alle prestazioni flagship, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s25-edge</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamsungS25_nero-3.jpg?v=1791882200</imageURL>
-        <categories>Samsung Galaxy S25</categories>
+        <ID>15837637083470</ID>
+        <name>Samsung Galaxy S22 Ultra 5G Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S22 Ultra 5G ricondizionato &lt;/strong&gt;– S Pen integrata, fotocamera da 108 MP e chip Exynos 2200 per il flagship definitivo del 2022Scopri il Samsung Galaxy S22 Ultra 5G ricondizionato: il top di gamma Samsung del 2022 con S Pen integrata per la prima volta nella storia della serie S, fotocamera principale da 108 MP, chip Exynos 2200 realizzato a 4 nanometri e display Dynamic AMOLED 2X da 6,8 pollici. Certificato e testato, offre il massimo in termini di produttività, fotografia e prestazioni, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-s22-ultra-5g</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/GalaxyS22UltraVerde-1.jpg?v=1795183983</imageURL>
+        <categories>Samsung Galaxy S22</categories>
         <brand>Samsung</brand>
-        <model>Samsung Galaxy S25 Edge Ricondizionato</model>
+        <model>Samsung Galaxy S22 Ultra 5G Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59708110471502</ID>
+                <ID>59695499608398</ID>
                 <sku/>
-                <price>569.00</price>
+                <price>419.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
-                <color>Titanium Icyblue</color>
-                <memoria>512GB</memoria>
+                <color>Verde</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59709052092750</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Phantom</color>
+                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
@@ -70,29 +81,6 @@
         </variants>
     </product>
     <product>
-        <ID>15837641736526</ID>
-        <name>Samsung Galaxy Z Fold 4 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy Z Fold4 5G ricondizionato&lt;/strong&gt; – Il pieghevole Samsung con display interno da 7,6 pollici, chip Snapdragon 8+ Gen 1 e fotocamera sotto il display Scopri il Samsung Galaxy Z Fold4 5G ricondizionato: lo smartphone pieghevole di fascia alta Samsung del 2022 con display interno Dynamic AMOLED 2X da 7,6 pollici, chip Snapdragon 8+ Gen 1, fotocamera frontale interna sotto il display e sistema a tripla fotocamera posteriore con sensore principale da 50 MP. Certificato e testato, offre un'esperienza multitasking avanzata in un design pieghevole raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-z-fold-4</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/ZFold4beige-1.jpg?v=1780494219</imageURL>
-        <categories>Samsung Galaxy Z Fold 4</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy Z Fold 4 Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59707761885518</ID>
-                <sku/>
-                <price>569.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Cosmic Black</color>
-                <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15851056267598</ID>
         <name>Samsung Galaxy S23 Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 ricondizionato &lt;/strong&gt;– Prestazioni flagship con chip Snapdragon 8 Gen 2 e fotocamera da 50 MPSamsung Galaxy S23 ricondizionato – Prestazioni flagship con chip Snapdragon 8 Gen 2 e fotocamera da 50 MP Scopri il Samsung Galaxy S23 ricondizionato: lo smartphone Android di punta del 2023 con il potente chip Snapdragon 8 Gen 2 ottimizzato per Samsung, display Dynamic AMOLED 2X da 6,1 pollici e sistema fotografico avanzato con fotocamera principale da 50 MP. Certificato e testato, offre prestazioni eccellenti in un form factor compatto e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -102,17 +90,6 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy S23 Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59759887483214</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Lavanda</color>
-                <memoria>128GB</memoria>
-            </variant>
             <variant>
                 <ID>59759887548750</ID>
                 <sku/>
@@ -213,40 +190,6 @@
                 <sale>No</sale>
                 <color>Titanio Grigio</color>
                 <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15738720846158</ID>
-        <name>Samsung Galaxy S25 Ultra Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S25 Ultra ricondizionato &lt;/strong&gt;– Il flagship definitivo con S Pen integrata e intelligenza artificiale avanzata Scopri il Samsung Galaxy S25 Ultra ricondizionato: il top di gamma assoluto Samsung del 2025, con display Dynamic AMOLED 2X da 6,9 pollici, S Pen integrata, chip Snapdragon 8 Elite e fotocamera principale da 200 MP. Certificato e testato, offre il massimo in termini di produttività, fotografia e intelligenza artificiale, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s25-ultra</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S25ultragrigio-1.jpg?v=1780492147</imageURL>
-        <categories>Samsung Galaxy S25</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S25 Ultra Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59797404942670</ID>
-                <sku/>
-                <price>819.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanium Jetblack</color>
-                <memoria>512GB</memoria>
-            </variant>
-            <variant>
-                <ID>60233514975566</ID>
-                <sku/>
-                <price>819.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanium Silverblue</color>
-                <memoria>512GB</memoria>
             </variant>
         </variants>
     </product>
@@ -360,28 +303,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Grafite</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59288201757006</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Oro</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757520716110</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu Pacifico</color>
                 <memoria>128GB</memoria>
             </variant>
         </variants>
@@ -499,17 +420,6 @@
         <model>Apple iPhone 16 Pro Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59595804639566</ID>
-                <sku/>
-                <price>769.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Nero</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
                 <ID>59595804672334</ID>
                 <sku/>
                 <price>769.00</price>
@@ -545,42 +455,6 @@
         </variants>
     </product>
     <product>
-        <ID>15738142359886</ID>
-        <name>Apple iPhone 15 Pro Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 Pro ricondizionato&lt;/strong&gt; – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple.&lt;/p&gt;
-&lt;p&gt;Scopri l'Apple iPhone 15 Pro ricondizionato: il primo iPhone realizzato in titanio di grado aerospaziale, con il rivoluzionario chip A17 Pro, il tasto Azione personalizzabile e il connettore USB-C con supporto USB 3.&lt;/p&gt;
-&lt;p&gt;Certificato e testato, offre prestazioni da console di gioco, un sistema fotografico a tripla fotocamera di livello professionale e una costruzione premium, il tutto a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-15-pro</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Problack-1.jpg?v=1780305681</imageURL>
-        <categories>Apple iPhone 15</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 15 Pro Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59292152004942</ID>
-                <sku/>
-                <price>619.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Blu</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59287808901454</ID>
-                <sku/>
-                <price>619.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Naturale</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15755923521870</ID>
         <name>Apple iPhone 16 Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 16 ricondizionato &lt;/strong&gt;– Il primo iPhone progettato per Apple Intelligence con chip A18 e fotocamera con tasto Controllo fotocamera Scopri l'Apple iPhone 16 ricondizionato: il primo iPhone nativamente progettato per Apple Intelligence, con il nuovo chip A18, il rivoluzionario tasto Controllo fotocamera, il tasto Azione personalizzabile e un sistema fotografico avanzato con fusione audio video. Certificato e testato dai nostri tecnici, rappresenta l'ingresso nella nuova era dell'intelligenza artificiale Apple, disponibile a un prezzo conveniente e in ottica sostenibile. &lt;/p&gt;</description>
@@ -590,17 +464,6 @@
         <brand>Apple</brand>
         <model>Apple iPhone 16 Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59358406902094</ID>
-                <sku/>
-                <price>619.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero</color>
-                <memoria>128GB</memoria>
-            </variant>
             <variant>
                 <ID>59358407197006</ID>
                 <sku/>
@@ -703,17 +566,6 @@
         <model>Apple iPhone 13 Pro Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59287156523342</ID>
-                <sku/>
-                <price>519.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Argento</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
                 <ID>59287156719950</ID>
                 <sku/>
                 <price>419.00</price>
@@ -767,17 +619,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Mezzanotte</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59286914466126</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Rosa</color>
                 <memoria>256GB</memoria>
             </variant>
             <variant>
