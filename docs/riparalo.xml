@@ -1,6 +1,29 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
+        <ID>15824536371534</ID>
+        <name>Samsung Galaxy S23 Ultra Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 Ultra ricondizionato &lt;/strong&gt;– S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Samsung Galaxy S23 Ultra ricondizionato – S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Scopri il Samsung Galaxy S23 Ultra ricondizionato: il top di gamma Samsung del 2023 con S Pen integrata, fotocamera principale da 200 MP, chip Snapdragon 8 Gen 2 ottimizzato per Samsung e display Dynamic AMOLED 2X da 6,8 pollici. Certificato e testato, offre il massimo in termini di produttività, fotografia e prestazioni, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-s23-ultra</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S23ultragray-1.jpg?v=1780314726</imageURL>
+        <categories>Samsung Galaxy S23 Ultra</categories>
+        <brand>Samsung</brand>
+        <model>Samsung Galaxy S23 Ultra Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59695542239566</ID>
+                <sku/>
+                <price>519.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Phantom</color>
+                <memoria>512GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
         <ID>15837637083470</ID>
         <name>Samsung Galaxy S22 Ultra 5G Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S22 Ultra 5G ricondizionato &lt;/strong&gt;– S Pen integrata, fotocamera da 108 MP e chip Exynos 2200 per il flagship definitivo del 2022Scopri il Samsung Galaxy S22 Ultra 5G ricondizionato: il top di gamma Samsung del 2022 con S Pen integrata per la prima volta nella storia della serie S, fotocamera principale da 108 MP, chip Exynos 2200 realizzato a 4 nanometri e display Dynamic AMOLED 2X da 6,8 pollici. Certificato e testato, offre il massimo in termini di produttività, fotografia e prestazioni, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -250,6 +273,17 @@
         <model>Samsung Galaxy S26 Ultra Ricondizionato</model>
         <variants>
             <variant>
+                <ID>60033613791566</ID>
+                <sku/>
+                <price>1039.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero</color>
+                <memoria>512GB</memoria>
+            </variant>
+            <variant>
                 <ID>59871567774030</ID>
                 <sku/>
                 <price>1039.00</price>
@@ -270,17 +304,6 @@
                 <sale>No</sale>
                 <color>Azzurro Cielo</color>
                 <memoria>512GB</memoria>
-            </variant>
-            <variant>
-                <ID>61839997272398</ID>
-                <sku/>
-                <price>929.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Azzurro Cielo</color>
-                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
@@ -350,6 +373,17 @@
                 <sale>No</sale>
                 <color>Nero</color>
                 <memoria>64GB</memoria>
+            </variant>
+            <variant>
+                <ID>59288160731470</ID>
+                <sku/>
+                <price>269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero</color>
+                <memoria>128GB</memoria>
             </variant>
             <variant>
                 <ID>59764201226574</ID>
@@ -464,6 +498,17 @@
         <brand>Apple</brand>
         <model>Apple iPhone 16 Ricondizionato</model>
         <variants>
+            <variant>
+                <ID>59358406902094</ID>
+                <sku/>
+                <price>619.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero</color>
+                <memoria>128GB</memoria>
+            </variant>
             <variant>
                 <ID>59358407197006</ID>
                 <sku/>
@@ -619,6 +664,17 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Mezzanotte</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59286914466126</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Rosa</color>
                 <memoria>256GB</memoria>
             </variant>
             <variant>
