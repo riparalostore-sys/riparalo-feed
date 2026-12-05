@@ -1,6 +1,109 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
+        <ID>15815521927502</ID>
+        <name>Samsung Galaxy Z Flip 6 Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy Z Flip6 5G ricondizionato &lt;/strong&gt;– Il pieghevole compatto più intelligente con Galaxy AI e batteria potenziata da 4.000 mAhScopri il Samsung Galaxy Z Flip6 5G ricondizionato: lo smartphone pieghevole a conchiglia di ultima generazione con il potente chip Snapdragon 8 Gen 3, batteria potenziata da 4.000 mAh e funzionalità Galaxy AI integrate per la fotografia e la produttività intelligente. Certificato e testato, rappresenta il pieghevole compatto più avanzato di Samsung, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-z-flip-6</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/ZFlip6blu-1.jpg?v=1780316837</imageURL>
+        <categories>Samsung Galaxy Z Flip 6</categories>
+        <brand>Samsung</brand>
+        <model>Samsung Galaxy Z Flip 6 Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59783470350670</ID>
+                <sku/>
+                <price>519.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Crafted Black</color>
+                <memoria>512GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15837640622414</ID>
+        <name>Samsung Galaxy S25 Edge Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S25 Edge ricondizionato &lt;/strong&gt;– Il flagship Samsung più sottile di sempre con fotocamera da 200 MP e scocca in titanio da soli 5,8 mmScopri il Samsung Galaxy S25 Edge ricondizionato: il modello più sottile e leggero della gamma Galaxy S25, con scocca in titanio spessa appena 5,8 mm, fotocamera principale da 200 MP mutuata dal Galaxy S25 Ultra, chip Snapdragon 8 Elite e display Dynamic AMOLED 2X da 6,7 pollici. Certificato e testato, ridefinisce il concetto di smartphone premium ultrasottile senza rinunciare alle prestazioni flagship, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-s25-edge</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamsungS25_nero-3.jpg?v=1791882200</imageURL>
+        <categories>Samsung Galaxy S25</categories>
+        <brand>Samsung</brand>
+        <model>Samsung Galaxy S25 Edge Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>61948943827278</ID>
+                <sku/>
+                <price>479.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanium Silver</color>
+                <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15851055841614</ID>
+        <name>Samsung Galaxy S22 Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;Samsung Galaxy S22 ricondizionato – Display Dynamic AMOLED 2X da 6,1 pollici, chip Exynos 2200 e tripla fotocamera da 50 MP per il flagship compatto del 2022Scopri il Samsung Galaxy S22 ricondizionato: lo smartphone Android di punta del 2022 in formato compatto, con il chip Exynos 2200 realizzato a 4 nanometri con GPU AMD, display Dynamic AMOLED 2X da 6,1 pollici con frequenza di aggiornamento adattiva a 120Hz e tripla fotocamera con sensore principale da 50 MP. Certificato e testato, offre prestazioni flagship in un design tascabile e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-s22</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamungGalaxyS22nero-3.jpg?v=1783334126</imageURL>
+        <categories>Samsung Galaxy S22</categories>
+        <brand>Samsung</brand>
+        <model>Samsung Galaxy S22 Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59759882436942</ID>
+                <sku/>
+                <price>269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Phantom</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
+                <ID>59759882404174</ID>
+                <sku/>
+                <price>269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Pink Gold</color>
+                <memoria>128GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15874168488270</ID>
+        <name>Apple iPhone 17 Pro Max Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 17 Pro Max ricondizionato &lt;/strong&gt;– Il top di gamma Apple con display da 6,9 pollici, chip A19 Pro, zoom ottico 8x e batteria record da 5.088 mAh Scopri l'Apple iPhone 17 Pro Max ricondizionato: il top di gamma assoluto della lineup Apple 2025, con il rivoluzionario design unibody in alluminio forgiato, display Super Retina XDR ProMotion da 6,9 pollici, chip A19 Pro con camera di vapore integrata, sistema a tripla fotocamera Pro Fusion da 48 MP con teleobiettivo tetraprisma e zoom di qualità ottica fino a 8x, e la batteria più capiente mai montata su un iPhone. Certificato e testato, rappresenta il massimo della tecnologia Apple disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/apple-iphone-17-pro-max</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone17promaxargento-1.jpg?v=1789459607</imageURL>
+        <categories>Apple iPhone 17</categories>
+        <brand>Apple</brand>
+        <model>Apple iPhone 17 Pro Max Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59956215972174</ID>
+                <sku/>
+                <price>1269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Arancione Cosmico</color>
+                <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
         <ID>15824536371534</ID>
         <name>Samsung Galaxy S23 Ultra Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 Ultra ricondizionato &lt;/strong&gt;– S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Samsung Galaxy S23 Ultra ricondizionato – S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Scopri il Samsung Galaxy S23 Ultra ricondizionato: il top di gamma Samsung del 2023 con S Pen integrata, fotocamera principale da 200 MP, chip Snapdragon 8 Gen 2 ottimizzato per Samsung e display Dynamic AMOLED 2X da 6,8 pollici. Certificato e testato, offre il massimo in termini di produttività, fotografia e prestazioni, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -21,6 +124,17 @@
                 <color>Nero Phantom</color>
                 <memoria>512GB</memoria>
             </variant>
+            <variant>
+                <ID>59695542108494</ID>
+                <sku/>
+                <price>519.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Verde</color>
+                <memoria>512GB</memoria>
+            </variant>
         </variants>
     </product>
     <product>
@@ -34,6 +148,17 @@
         <model>Samsung Galaxy S22 Ultra 5G Ricondizionato</model>
         <variants>
             <variant>
+                <ID>59695499575630</ID>
+                <sku/>
+                <price>369.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Verde</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
                 <ID>59695499608398</ID>
                 <sku/>
                 <price>419.00</price>
@@ -45,6 +170,17 @@
                 <memoria>256GB</memoria>
             </variant>
             <variant>
+                <ID>59695499641166</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Verde</color>
+                <memoria>512GB</memoria>
+            </variant>
+            <variant>
                 <ID>59709052092750</ID>
                 <sku/>
                 <price>419.00</price>
@@ -53,6 +189,28 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Nero Phantom</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59709052125518</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Phantom</color>
+                <memoria>512GB</memoria>
+            </variant>
+            <variant>
+                <ID>59709052191054</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Phantom White</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
@@ -68,6 +226,28 @@
         <model>Samsung Galaxy S24 Ricondizionato</model>
         <variants>
             <variant>
+                <ID>59759888695630</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Onice</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
+                <ID>59759888367950</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Marble Gray</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
                 <ID>59759888531790</ID>
                 <sku/>
                 <price>419.00</price>
@@ -76,6 +256,17 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Giallo Ambra</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
+                <ID>59759888793934</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Viola Cobalto</color>
                 <memoria>128GB</memoria>
             </variant>
         </variants>
@@ -113,6 +304,17 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy S23 Ricondizionato</model>
         <variants>
+            <variant>
+                <ID>59759887483214</ID>
+                <sku/>
+                <price>369.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Lavanda</color>
+                <memoria>128GB</memoria>
+            </variant>
             <variant>
                 <ID>59759887548750</ID>
                 <sku/>
@@ -171,6 +373,17 @@
                 <memoria>256GB</memoria>
             </variant>
             <variant>
+                <ID>59757538279758</ID>
+                <sku/>
+                <price>669.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Nero</color>
+                <memoria>512GB</memoria>
+            </variant>
+            <variant>
                 <ID>59757538476366</ID>
                 <sku/>
                 <price>669.00</price>
@@ -193,6 +406,17 @@
                 <memoria>256GB</memoria>
             </variant>
             <variant>
+                <ID>59757538345294</ID>
+                <sku/>
+                <price>669.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Viola</color>
+                <memoria>512GB</memoria>
+            </variant>
+            <variant>
                 <ID>59757538378062</ID>
                 <sku/>
                 <price>619.00</price>
@@ -204,6 +428,17 @@
                 <memoria>256GB</memoria>
             </variant>
             <variant>
+                <ID>59757538672974</ID>
+                <sku/>
+                <price>669.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Giallo</color>
+                <memoria>512GB</memoria>
+            </variant>
+            <variant>
                 <ID>59757538443598</ID>
                 <sku/>
                 <price>619.00</price>
@@ -213,6 +448,17 @@
                 <sale>No</sale>
                 <color>Titanio Grigio</color>
                 <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59757538771278</ID>
+                <sku/>
+                <price>669.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Grigio</color>
+                <memoria>512GB</memoria>
             </variant>
         </variants>
     </product>
@@ -295,15 +541,15 @@
                 <memoria>512GB</memoria>
             </variant>
             <variant>
-                <ID>61839997239630</ID>
+                <ID>61723800043854</ID>
                 <sku/>
-                <price>1039.00</price>
+                <price>929.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
-                <color>Azzurro Cielo</color>
-                <memoria>512GB</memoria>
+                <color>Nero</color>
+                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
@@ -454,6 +700,17 @@
         <model>Apple iPhone 16 Pro Ricondizionato</model>
         <variants>
             <variant>
+                <ID>59695428665678</ID>
+                <sku/>
+                <price>869.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Nero</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
                 <ID>59595804672334</ID>
                 <sku/>
                 <price>769.00</price>
@@ -463,6 +720,17 @@
                 <sale>No</sale>
                 <color>Titanio Sabbia</color>
                 <memoria>128GB</memoria>
+            </variant>
+            <variant>
+                <ID>59695428698446</ID>
+                <sku/>
+                <price>869.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Sabbia</color>
+                <memoria>256GB</memoria>
             </variant>
             <variant>
                 <ID>59595804705102</ID>
@@ -476,15 +744,26 @@
                 <memoria>128GB</memoria>
             </variant>
             <variant>
-                <ID>59595804737870</ID>
+                <ID>59695428731214</ID>
                 <sku/>
-                <price>769.00</price>
+                <price>869.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Naturale</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59695428763982</ID>
+                <sku/>
+                <price>869.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Bianco</color>
-                <memoria>128GB</memoria>
+                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
@@ -499,15 +778,15 @@
         <model>Apple iPhone 16 Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59358406902094</ID>
+                <ID>59358407000398</ID>
                 <sku/>
-                <price>619.00</price>
+                <price>719.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
                 <color>Nero</color>
-                <memoria>128GB</memoria>
+                <memoria>256GB</memoria>
             </variant>
             <variant>
                 <ID>59358407197006</ID>
@@ -620,17 +899,6 @@
                 <sale>No</sale>
                 <color>Grafite</color>
                 <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>61565543711054</ID>
-                <sku/>
-                <price>569.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Verde Alpino</color>
-                <memoria>512GB</memoria>
             </variant>
         </variants>
     </product>
