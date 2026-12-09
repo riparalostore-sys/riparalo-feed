@@ -13,17 +13,6 @@
         <model>Apple iPhone 15 Pro Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59305024192846</ID>
-                <sku/>
-                <price>719.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Nero</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
                 <ID>59292152037710</ID>
                 <sku/>
                 <price>719.00</price>
@@ -43,17 +32,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Naturale</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59292152168782</ID>
-                <sku/>
-                <price>719.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Bianco</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
@@ -100,17 +78,6 @@
                 <sale>No</sale>
                 <color>Viola Scuro</color>
                 <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757525041486</ID>
-                <sku/>
-                <price>689.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Viola Scuro</color>
-                <memoria>512GB</memoria>
             </variant>
         </variants>
     </product>
@@ -192,17 +159,6 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy S23 Ultra Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59695542239566</ID>
-                <sku/>
-                <price>519.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero Phantom</color>
-                <memoria>512GB</memoria>
-            </variant>
             <variant>
                 <ID>59637131051342</ID>
                 <sku/>
@@ -327,17 +283,6 @@
                 <memoria>128GB</memoria>
             </variant>
             <variant>
-                <ID>59759888367950</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Marble Gray</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
                 <ID>59759888531790</ID>
                 <sku/>
                 <price>419.00</price>
@@ -358,29 +303,6 @@
                 <sale>No</sale>
                 <color>Viola Cobalto</color>
                 <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15837635969358</ID>
-        <name>Samsung Galaxy S21 Ultra 5G Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S21 Ultra 5G ricondizionato &lt;/strong&gt;– Fotocamera da 108 MP con Space Zoom 100x, display QHD+ a 120 Hz e supporto S Pen Scopri il Samsung Galaxy S21 Ultra 5G ricondizionato: un top di gamma certificato e testato, pensato per chi cerca il massimo in fotografia e prestazioni senza spendere quanto per un nuovo. Ha il processore Exynos 2100 a 5 nm e un display Dynamic AMOLED 2X da 6,8 pollici QHD+ con refresh adattivo fino a 120 Hz. Il comparto fotografico è professionale, con sensore da 108 MP e doppio teleobiettivo fino a 100x. Compatibile con la S Pen e con il 5G, è una scelta di classe premium, conveniente e sostenibile. &lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s21-ultra-5g</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S21UltraNero-1.jpg?v=1796129762</imageURL>
-        <categories>Samsung Galaxy S21</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S21 Ultra 5G Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59709139190094</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero Phantom</color>
-                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
@@ -597,17 +519,6 @@
         <model>Samsung Galaxy S26 Ultra Ricondizionato</model>
         <variants>
             <variant>
-                <ID>60033613791566</ID>
-                <sku/>
-                <price>1039.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero</color>
-                <memoria>512GB</memoria>
-            </variant>
-            <variant>
                 <ID>59871567774030</ID>
                 <sku/>
                 <price>1039.00</price>
@@ -617,17 +528,6 @@
                 <sale>No</sale>
                 <color>Viola Cobalto</color>
                 <memoria>512GB</memoria>
-            </variant>
-            <variant>
-                <ID>61723800043854</ID>
-                <sku/>
-                <price>929.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero</color>
-                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
@@ -1045,6 +945,28 @@
         <model>Apple iPhone 14 Ricondizionato</model>
         <variants>
             <variant>
+                <ID>59757523337550</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Galassia</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59757523370318</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Blu</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
                 <ID>59287581917518</ID>
                 <sku/>
                 <price>419.00</price>
@@ -1066,6 +988,39 @@
                 <color>Viola</color>
                 <memoria>256GB</memoria>
             </variant>
+            <variant>
+                <ID>59374981054798</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Giallo</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59287581131086</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Mezzanotte</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59997749739854</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Rosso</color>
+                <memoria>256GB</memoria>
+            </variant>
         </variants>
     </product>
     <product>
@@ -1078,17 +1033,6 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy Z Flip 4 Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59595805098318</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu</color>
-                <memoria>256GB</memoria>
-            </variant>
             <variant>
                 <ID>59758282408270</ID>
                 <sku/>
