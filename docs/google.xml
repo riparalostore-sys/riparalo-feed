@@ -6,33 +6,6 @@
     <description>Feed prodotti ricondizionati per Google Merchant Center</description>
     
     <item>
-      <g:id>shopify_ZZ_15738142359886_59305024192846</g:id>
-      <g:item_group_id>15738142359886</g:item_group_id>
-      <title>Apple iPhone 15 Pro 256GB Ricondizionato Premium Titanio Nero - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 15 Pro ricondizionato – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple. Scopri l'Apple iPhone 15 Pro ricondizionato: il primo iPhone realizzato in titanio di grado aerospaziale, con il rivoluzionario chip A17 Pro, il tasto Azione personalizzabile e il connettore USB-C con supporto USB 3. Certificato e testato, offre prestazioni da console di gioco, un sistema fotografico a tripla fotocamera di livello professionale e una costruzione premium, il tutto a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-15-pro?variant=59305024192846</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Problack-1.jpg?v=1780305681</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>719.00 EUR</g:price>
-      <g:brand>Apple</g:brand>
-      <g:color>Titanio Nero</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>600-799</g:custom_label_0>
-      <g:custom_label_1>iphone-pro</g:custom_label_1>
-      <g:custom_label_2>Apple iPhone 15 Pro</g:custom_label_2>
-    </item>
-    <item>
       <g:id>shopify_ZZ_15738142359886_59292152037710</g:id>
       <g:item_group_id>15738142359886</g:item_group_id>
       <title>Apple iPhone 15 Pro 256GB Ricondizionato Premium Titanio Blu - Batteria Nuova</title>
@@ -71,33 +44,6 @@
       <g:price>719.00 EUR</g:price>
       <g:brand>Apple</g:brand>
       <g:color>Titanio Naturale</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>600-799</g:custom_label_0>
-      <g:custom_label_1>iphone-pro</g:custom_label_1>
-      <g:custom_label_2>Apple iPhone 15 Pro</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15738142359886_59292152168782</g:id>
-      <g:item_group_id>15738142359886</g:item_group_id>
-      <title>Apple iPhone 15 Pro 256GB Ricondizionato Premium Titanio Bianco - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 15 Pro ricondizionato – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple. Scopri l'Apple iPhone 15 Pro ricondizionato: il primo iPhone realizzato in titanio di grado aerospaziale, con il rivoluzionario chip A17 Pro, il tasto Azione personalizzabile e il connettore USB-C con supporto USB 3. Certificato e testato, offre prestazioni da console di gioco, un sistema fotografico a tripla fotocamera di livello professionale e una costruzione premium, il tutto a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-15-pro?variant=59292152168782</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Protitaniobianco-1.jpg?v=1780305880</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>719.00 EUR</g:price>
-      <g:brand>Apple</g:brand>
-      <g:color>Titanio Bianco</g:color>
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>267</g:google_product_category>
       <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
@@ -191,33 +137,6 @@
         <g:price>0.00 EUR</g:price>
       </g:shipping>
       <g:custom_label_0>400-599</g:custom_label_0>
-      <g:custom_label_1>iphone-pro-max</g:custom_label_1>
-      <g:custom_label_2>Apple iPhone 14 Pro Max</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15738116637006_59757525041486</g:id>
-      <g:item_group_id>15738116637006</g:item_group_id>
-      <title>Apple iPhone 14 Pro Max 512GB Ricondizionato Premium Viola Scuro - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 14 Pro Max ricondizionato – Il top di gamma Apple con display Always-On e autonomia record Scopri l'Apple iPhone 14 Pro Max ricondizionato: lo smartphone Apple più grande e autonomo della gamma 14 Pro, con Dynamic Island, display Always-On ProMotion da 6,7 pollici, fotocamera principale da 48 MP e chip A16 Bionic. Certificato e testato, rappresenta il massimo della tecnologia Apple disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-14-pro-max?variant=59757525041486</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14Promaxpurple-1.jpg?v=1780319961</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>689.00 EUR</g:price>
-      <g:brand>Apple</g:brand>
-      <g:color>Viola Scuro</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>600-799</g:custom_label_0>
       <g:custom_label_1>iphone-pro-max</g:custom_label_1>
       <g:custom_label_2>Apple iPhone 14 Pro Max</g:custom_label_2>
     </item>
@@ -328,33 +247,6 @@
       <g:custom_label_0>fino-400</g:custom_label_0>
       <g:custom_label_1>samsung</g:custom_label_1>
       <g:custom_label_2>Samsung Galaxy S22</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15824536371534_59695542239566</g:id>
-      <g:item_group_id>15824536371534</g:item_group_id>
-      <title>Samsung Galaxy S23 Ultra 512GB Ricondizionato Premium Nero Phantom - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S23 Ultra ricondizionato – S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Samsung Galaxy S23 Ultra ricondizionato – S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Scopri il Samsung Galaxy S23 Ultra ricondizionato: il top di gamma Samsung del 2023 con S Pen integrata, fotocamera principale da 200 MP, chip Snapdragon 8 Gen 2 ottimizzato per Samsung e display Dynamic AMOLED 2X da 6,8 pollici. Certificato e testato, offre il massimo in termini di produttività, fotografia e prestazioni, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-s23-ultra?variant=59695542239566</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S23ultrablack-1.jpg?v=1780314849</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>519.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Nero Phantom</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>400-599</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy S23 Ultra</g:custom_label_2>
     </item>
     <item>
       <g:id>shopify_ZZ_15824536371534_59637131051342</g:id>
@@ -600,33 +492,6 @@
       <g:custom_label_2>Samsung Galaxy S24</g:custom_label_2>
     </item>
     <item>
-      <g:id>shopify_ZZ_15851056431438_59759888367950</g:id>
-      <g:item_group_id>15851056431438</g:item_group_id>
-      <title>Samsung Galaxy S24 128GB Ricondizionato Premium Marble Gray - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S24 ricondizionato – Galaxy AI e chip Snapdragon 8 Gen 3 nel flagship compatto del 2024. Samsung Galaxy S24 ricondizionato – Galaxy AI e chip Snapdragon 8 Gen 3 nel flagship compatto del 2024 Scopri il Samsung Galaxy S24 ricondizionato: lo smartphone Android di punta del 2024 in formato compatto, con il potente chip Snapdragon 8 Gen 3 ottimizzato per Samsung, Galaxy AI integrata per funzionalità di intelligenza artificiale avanzate e display Dynamic AMOLED 2X da 6,2 pollici con luminosità fino a 2600 nit. Certificato e testato, offre prestazioni flagship in un design tascabile e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-s24?variant=59759888367950</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S24marblegray-1.jpg?v=1780067404</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>419.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Marble Gray</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>400-599</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy S24</g:custom_label_2>
-    </item>
-    <item>
       <g:id>shopify_ZZ_15851056431438_59759888531790</g:id>
       <g:item_group_id>15851056431438</g:item_group_id>
       <title>Samsung Galaxy S24 128GB Ricondizionato Premium Giallo Ambra - Batteria Nuova</title>
@@ -679,33 +544,6 @@
       <g:custom_label_0>400-599</g:custom_label_0>
       <g:custom_label_1>samsung</g:custom_label_1>
       <g:custom_label_2>Samsung Galaxy S24</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15837635969358_59709139190094</g:id>
-      <g:item_group_id>15837635969358</g:item_group_id>
-      <title>Samsung Galaxy S21 Ultra 5G 256GB Ricondizionato Premium Nero Phantom - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S21 Ultra 5G ricondizionato – Fotocamera da 108 MP con Space Zoom 100x, display QHD+ a 120 Hz e supporto S Pen Scopri il Samsung Galaxy S21 Ultra 5G ricondizionato: un top di gamma certificato e testato, pensato per chi cerca il massimo in fotografia e prestazioni senza spendere quanto per un nuovo. Ha il processore Exynos 2100 a 5 nm e un display Dynamic AMOLED 2X da 6,8 pollici QHD+ con refresh adattivo fino a 120 Hz. Il comparto fotografico è professionale, con sensore da 108 MP e doppio teleobiettivo fino a 100x. Compatibile con la S Pen e con il 5G, è una scelta di classe premium, conveniente e sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-s21-ultra-5g?variant=59709139190094</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S21UltraNero-1.jpg?v=1796129762</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>369.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Nero Phantom</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>fino-400</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy S21 Ultra 5G</g:custom_label_2>
     </item>
     <item>
       <g:id>shopify_ZZ_15851056267598_59759887483214</g:id>
@@ -1086,33 +924,6 @@
       <g:custom_label_2>Samsung Galaxy Z Flip 7</g:custom_label_2>
     </item>
     <item>
-      <g:id>shopify_ZZ_15850597122382_60033613791566</g:id>
-      <g:item_group_id>15850597122382</g:item_group_id>
-      <title>Samsung Galaxy S26 Ultra 512GB Ricondizionato Premium Nero - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S26 Ultra ricondizionato – Privacy Display integrato, fotocamera da 200 MP con apertura ƒ/1.4 e chip Snapdragon 8 Elite Gen 5 per il flagship definitivo del 2026Scopri il Samsung Galaxy S26 Ultra ricondizionato: il top di gamma Samsung del 2026 con il rivoluzionario Privacy Display integrato, primo nel mondo mobile, fotocamera principale da 200 MP con apertura ƒ/1.4 per il 47% di luce in più rispetto alla generazione precedente, chip Snapdragon 8 Elite Gen 5 e S Pen integrata. Certificato e testato, ridefinisce lo standard dei flagship Android con funzionalità esclusive e Galaxy AI di nuova generazione, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-s26-ultra?variant=60033613791566</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S26Ultra_nero-1.jpg?v=1793277735</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>1039.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Nero</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>1000-plus</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy S26 Ultra</g:custom_label_2>
-    </item>
-    <item>
       <g:id>shopify_ZZ_15850597122382_59871567774030</g:id>
       <g:item_group_id>15850597122382</g:item_group_id>
       <title>Samsung Galaxy S26 Ultra 512GB Ricondizionato Premium Viola Cobalto - Batteria Nuova</title>
@@ -1136,33 +947,6 @@
         <g:price>0.00 EUR</g:price>
       </g:shipping>
       <g:custom_label_0>1000-plus</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy S26 Ultra</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15850597122382_61723800043854</g:id>
-      <g:item_group_id>15850597122382</g:item_group_id>
-      <title>Samsung Galaxy S26 Ultra 256GB Ricondizionato Premium Nero - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S26 Ultra ricondizionato – Privacy Display integrato, fotocamera da 200 MP con apertura ƒ/1.4 e chip Snapdragon 8 Elite Gen 5 per il flagship definitivo del 2026Scopri il Samsung Galaxy S26 Ultra ricondizionato: il top di gamma Samsung del 2026 con il rivoluzionario Privacy Display integrato, primo nel mondo mobile, fotocamera principale da 200 MP con apertura ƒ/1.4 per il 47% di luce in più rispetto alla generazione precedente, chip Snapdragon 8 Elite Gen 5 e S Pen integrata. Certificato e testato, ridefinisce lo standard dei flagship Android con funzionalità esclusive e Galaxy AI di nuova generazione, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-s26-ultra?variant=61723800043854</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S26Ultra_nero-1.jpg?v=1793277735</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>929.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Nero</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>800-999</g:custom_label_0>
       <g:custom_label_1>samsung</g:custom_label_1>
       <g:custom_label_2>Samsung Galaxy S26 Ultra</g:custom_label_2>
     </item>
@@ -1950,6 +1734,60 @@
       <g:custom_label_2>Apple iPhone 13</g:custom_label_2>
     </item>
     <item>
+      <g:id>shopify_ZZ_15729132175694_59757523337550</g:id>
+      <g:item_group_id>15729132175694</g:item_group_id>
+      <title>Apple iPhone 14 256GB Ricondizionato Premium Galassia - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Scopri l'Apple iPhone 14 ricondizionato: uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A15 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-14?variant=59757523337550</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14galassia-1.jpg?v=1780308977</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>469.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Galassia</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>400-599</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 14</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15729132175694_59757523370318</g:id>
+      <g:item_group_id>15729132175694</g:item_group_id>
+      <title>Apple iPhone 14 256GB Ricondizionato Premium Blu - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Scopri l'Apple iPhone 14 ricondizionato: uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A15 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-14?variant=59757523370318</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14blu-1.jpg?v=1780309323</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>469.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Blu</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>400-599</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 14</g:custom_label_2>
+    </item>
+    <item>
       <g:id>shopify_ZZ_15729132175694_59287581917518</g:id>
       <g:item_group_id>15729132175694</g:item_group_id>
       <title>Apple iPhone 14 128GB Ricondizionato Premium Viola - Batteria Nuova</title>
@@ -2004,17 +1842,17 @@
       <g:custom_label_2>Apple iPhone 14</g:custom_label_2>
     </item>
     <item>
-      <g:id>shopify_ZZ_15815521894734_59595805098318</g:id>
-      <g:item_group_id>15815521894734</g:item_group_id>
-      <title>Samsung Galaxy Z Flip 4 256GB Ricondizionato Premium Blu - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy Z Flip4 5g ricondizionato – Lo smartphone pieghevole compatto con chip Snapdragon 8+ Gen 1 e design a conchiglia ultra-portatileScopri il Samsung Galaxy Z Flip4 5g ricondizionato: lo smartphone pieghevole a conchiglia di Samsung con chip Snapdragon 8+ Gen 1, display Flex AMOLED da 6,7 pollici e Flex Window da 1,9 pollici per notifiche e scatti rapidi senza aprire il telefono. Certificato e testato, unisce design iconico, portabilità estrema e prestazioni flagship, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-z-flip-4?variant=59595805098318</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamsungZFlip4blu-1.jpg?v=1780491600</g:image_link>
+      <g:id>shopify_ZZ_15729132175694_59374981054798</g:id>
+      <g:item_group_id>15729132175694</g:item_group_id>
+      <title>Apple iPhone 14 256GB Ricondizionato Premium Giallo - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Scopri l'Apple iPhone 14 ricondizionato: uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A15 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-14?variant=59374981054798</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14yellow-1.jpg?v=1780309542</g:image_link>
       <g:condition>refurbished</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>419.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Blu</g:color>
+      <g:price>469.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Giallo</g:color>
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>267</g:google_product_category>
       <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
@@ -2027,8 +1865,62 @@
         <g:price>0.00 EUR</g:price>
       </g:shipping>
       <g:custom_label_0>400-599</g:custom_label_0>
-      <g:custom_label_1>samsung-flip</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy Z Flip 4</g:custom_label_2>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 14</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15729132175694_59287581131086</g:id>
+      <g:item_group_id>15729132175694</g:item_group_id>
+      <title>Apple iPhone 14 256GB Ricondizionato Premium Mezzanotte - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Scopri l'Apple iPhone 14 ricondizionato: uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A15 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-14?variant=59287581131086</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14black-1.jpg?v=1780309748</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>469.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Mezzanotte</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>400-599</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 14</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15729132175694_59997749739854</g:id>
+      <g:item_group_id>15729132175694</g:item_group_id>
+      <title>Apple iPhone 14 256GB Ricondizionato Premium Rosso - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Scopri l'Apple iPhone 14 ricondizionato: uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A15 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-14?variant=59997749739854</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14red-1.jpg?v=1780309804</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>469.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Rosso</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>400-599</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 14</g:custom_label_2>
     </item>
     <item>
       <g:id>shopify_ZZ_15815521894734_59758282408270</g:id>
