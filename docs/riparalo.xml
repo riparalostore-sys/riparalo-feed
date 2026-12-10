@@ -1,25 +1,82 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
-        <ID>15837633741134</ID>
-        <name>Samsung Galaxy A54 5G Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy A54 5G ricondizionato &lt;/strong&gt;– Display Super AMOLED da 6,4 pollici, chip Exynos 1380 e fotocamera da 50 MP con OIS per la fascia media del 2023Scopri il Samsung Galaxy A54 5G ricondizionato: lo smartphone Android di fascia media del 2023 con display Super AMOLED da 6,4 pollici con frequenza di aggiornamento a 120Hz, chip Exynos 1380, tripla fotocamera con sensore principale da 50 MP con stabilizzazione ottica e batteria da 5.000 mAh. Certificato e testato, rappresenta uno dei migliori rapporti qualità-prezzo nella sua categoria, disponibile a un prezzo ancora più conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-a54-5g</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/A54lime-1.jpg?v=1796821547</imageURL>
-        <categories>Samsung Galaxy A54</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy A54 5G Ricondizionato</model>
+        <ID>15874168488270</ID>
+        <name>Apple iPhone 17 Pro Max Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 17 Pro Max ricondizionato &lt;/strong&gt;– Il top di gamma Apple con display da 6,9 pollici, chip A19 Pro, zoom ottico 8x e batteria record da 5.088 mAh Scopri l'Apple iPhone 17 Pro Max ricondizionato: il top di gamma assoluto della lineup Apple 2025, con il rivoluzionario design unibody in alluminio forgiato, display Super Retina XDR ProMotion da 6,9 pollici, chip A19 Pro con camera di vapore integrata, sistema a tripla fotocamera Pro Fusion da 48 MP con teleobiettivo tetraprisma e zoom di qualità ottica fino a 8x, e la batteria più capiente mai montata su un iPhone. Certificato e testato, rappresenta il massimo della tecnologia Apple disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/apple-iphone-17-pro-max</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone17promaxargento-1.jpg?v=1789459607</imageURL>
+        <categories>Apple iPhone 17</categories>
+        <brand>Apple</brand>
+        <model>Apple iPhone 17 Pro Max Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59695480406350</ID>
+                <ID>59871502664014</ID>
                 <sku/>
-                <price>199.00</price>
+                <price>1269.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
-                <color>Awesome Lime</color>
+                <color>Blu Intenso</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59956215972174</ID>
+                <sku/>
+                <price>1269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Arancione Cosmico</color>
+                <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15722871161166</ID>
+        <name>Apple iPhone 15 Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 ricondizionato&lt;/strong&gt; – Dynamic Island e USB-C per un'esperienza Apple moderna e conveniente Scopri l'Apple iPhone 15 ricondizionato: il primo iPhone della serie standard ad adottare il Dynamic Island e il connettore USB-C, insieme al potente chip A16 Bionic e a una fotocamera principale da 48 MP. Certificato e testato, rappresenta il punto di svolta nella gamma Apple standard, disponibile a un prezzo accessibile e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/apple-iphone-15</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15black-1.jpg?v=1780308414</imageURL>
+        <categories>Apple iPhone 15</categories>
+        <brand>Apple</brand>
+        <model>Apple iPhone 15 Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59287798513998</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Rosa</color>
                 <memoria>128GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15738064142670</ID>
+        <name>Apple iPhone 13 Pro Max Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 13 Pro Max ricondizionato &lt;/strong&gt;– Il massimo della tecnologia Apple a prezzo conveniente Scopri l'Apple iPhone 13 Pro Max ricondizionato: lo smartphone Apple più potente e con la batteria più longeva della gamma 13, dotato di display ProMotion da 120Hz, sistema fotografico a tripla fotocamera professionale e chip A15 Bionic. Certificato e testato, è la scelta perfetta per chi vuole il massimo dell'esperienza Apple in modo sostenibile e conveniente.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/apple-iphone-13-pro-max</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone13Promaxgold-1.jpg?v=1780323612</imageURL>
+        <categories>Apple iPhone 13</categories>
+        <brand>Apple</brand>
+        <model>Apple iPhone 13 Pro Max Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59287200170318</ID>
+                <sku/>
+                <price>569.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Grafite</color>
+                <memoria>512GB</memoria>
             </variant>
         </variants>
     </product>
@@ -58,42 +115,6 @@
         </variants>
     </product>
     <product>
-        <ID>15738142359886</ID>
-        <name>Apple iPhone 15 Pro Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 Pro ricondizionato&lt;/strong&gt; – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple.&lt;/p&gt;
-&lt;p&gt;Scopri l'Apple iPhone 15 Pro ricondizionato: il primo iPhone realizzato in titanio di grado aerospaziale, con il rivoluzionario chip A17 Pro, il tasto Azione personalizzabile e il connettore USB-C con supporto USB 3.&lt;/p&gt;
-&lt;p&gt;Certificato e testato, offre prestazioni da console di gioco, un sistema fotografico a tripla fotocamera di livello professionale e una costruzione premium, il tutto a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-15-pro</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Problack-1.jpg?v=1780305681</imageURL>
-        <categories>Apple iPhone 15</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 15 Pro Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59292152037710</ID>
-                <sku/>
-                <price>719.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Blu</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59292151906638</ID>
-                <sku/>
-                <price>719.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Naturale</color>
-                <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15738116637006</ID>
         <name>Apple iPhone 14 Pro Max Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 14 Pro Max ricondizionato&lt;/strong&gt; – Il top di gamma Apple con display Always-On e autonomia record Scopri l'Apple iPhone 14 Pro Max ricondizionato: lo smartphone Apple più grande e autonomo della gamma 14 Pro, con Dynamic Island, display Always-On ProMotion da 6,7 pollici, fotocamera principale da 48 MP e chip A16 Bionic. Certificato e testato, rappresenta il massimo della tecnologia Apple disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -104,71 +125,15 @@
         <model>Apple iPhone 14 Pro Max Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59287740318030</ID>
+                <ID>59757525238094</ID>
                 <sku/>
-                <price>539.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Oro</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757525008718</ID>
-                <sku/>
-                <price>589.00</price>
+                <price>689.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
                 <color>Nero Siderale</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757525303630</ID>
-                <sku/>
-                <price>539.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Viola Scuro</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15738108182862</ID>
-        <name>Apple iPhone 14 Pro Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Scopri l'Apple iPhone 14 ricondizionato: &lt;/strong&gt;uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A16 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-14-pro</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14black-1_220c0dd5-c232-450a-adc9-fe34bd331f42.jpg?v=1780322755</imageURL>
-        <categories>Apple iPhone 14</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 14 Pro Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59757524648270</ID>
-                <sku/>
-                <price>549.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero Siderale</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59287639032142</ID>
-                <sku/>
-                <price>549.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Argento</color>
-                <memoria>256GB</memoria>
+                <memoria>512GB</memoria>
             </variant>
         </variants>
     </product>
@@ -192,51 +157,6 @@
                 <sale>No</sale>
                 <color>Nero Phantom</color>
                 <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59759882502478</ID>
-                <sku/>
-                <price>269.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Verde</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15824536371534</ID>
-        <name>Samsung Galaxy S23 Ultra Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 Ultra ricondizionato &lt;/strong&gt;– S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Samsung Galaxy S23 Ultra ricondizionato – S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Scopri il Samsung Galaxy S23 Ultra ricondizionato: il top di gamma Samsung del 2023 con S Pen integrata, fotocamera principale da 200 MP, chip Snapdragon 8 Gen 2 ottimizzato per Samsung e display Dynamic AMOLED 2X da 6,8 pollici. Certificato e testato, offre il massimo in termini di produttività, fotografia e prestazioni, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s23-ultra</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S23ultragray-1.jpg?v=1780314726</imageURL>
-        <categories>Samsung Galaxy S23 Ultra</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S23 Ultra Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59637131051342</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Verde</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59695542108494</ID>
-                <sku/>
-                <price>519.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Verde</color>
-                <memoria>512GB</memoria>
             </variant>
         </variants>
     </product>
@@ -329,17 +249,6 @@
         <model>Samsung Galaxy S24 Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59759888695630</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero Onice</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
                 <ID>59759888531790</ID>
                 <sku/>
                 <price>419.00</price>
@@ -373,6 +282,17 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy S23 Ricondizionato</model>
         <variants>
+            <variant>
+                <ID>59759887679822</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Crema</color>
+                <memoria>256GB</memoria>
+            </variant>
             <variant>
                 <ID>59759887483214</ID>
                 <sku/>
@@ -566,52 +486,6 @@
         </variants>
     </product>
     <product>
-        <ID>15850597122382</ID>
-        <name>Samsung Galaxy S26 Ultra Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S26 Ultra ricondizionato&lt;/strong&gt; – Privacy Display integrato, fotocamera da 200 MP con apertura ƒ/1.4 e chip Snapdragon 8 Elite Gen 5 per il flagship definitivo del 2026Scopri il Samsung Galaxy S26 Ultra ricondizionato: il top di gamma Samsung del 2026 con il rivoluzionario Privacy Display integrato, primo nel mondo mobile, fotocamera principale da 200 MP con apertura ƒ/1.4 per il 47% di luce in più rispetto alla generazione precedente, chip Snapdragon 8 Elite Gen 5 e S Pen integrata. Certificato e testato, ridefinisce lo standard dei flagship Android con funzionalità esclusive e Galaxy AI di nuova generazione, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s26-ultra</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S26Ultra_nero-1.jpg?v=1793277735</imageURL>
-        <categories>Samsung Galaxy S26</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S26 Ultra Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59871567774030</ID>
-                <sku/>
-                <price>1039.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Viola Cobalto</color>
-                <memoria>512GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15738167361870</ID>
-        <name>Apple iPhone 12 Pro Max Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 12 Pro Max ricondizionato&lt;/strong&gt; – Il più grande e potente iPhone del 2020 a un prezzo conveniente Scopri l'Apple iPhone 12 Pro Max ricondizionato: il top di gamma Apple del 2020 con il display più grande della lineup, sensore fotografico principale di dimensioni record, stabilizzazione ottica con spostamento del sensore di prima generazione e chip A14 Bionic. Certificato e testato, offre il massimo in termini di fotografia, display e autonomia della gamma iPhone 12, disponibile a un prezzo accessibile e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-12-pro-max</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone12Promaxgrafite-1.jpg?v=1780325809</imageURL>
-        <categories>Apple iPhone 12</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 12 Pro Max Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59288201167182</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Grafite</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15738162053454</ID>
         <name>Apple iPhone 12 Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 12 ricondizionato&lt;/strong&gt; – Il primo iPhone 5G a un prezzo ancora più accessibile Scopri l'Apple iPhone 12 ricondizionato: il primo iPhone con connettività 5G e design piatto iconico, dotato del potente chip A14 Bionic, display Super Retina XDR OLED da 6,1 pollici e supporto MagSafe. Certificato e testato, è la scelta ideale per chi vuole entrare nell'ecosistema Apple con uno smartphone moderno, affidabile e sostenibile a un prezzo conveniente.&lt;/p&gt;</description>
@@ -633,39 +507,6 @@
                 <memoria>64GB</memoria>
             </variant>
             <variant>
-                <ID>59288160731470</ID>
-                <sku/>
-                <price>269.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59288161026382</ID>
-                <sku/>
-                <price>269.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Bianco</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59288123048270</ID>
-                <sku/>
-                <price>319.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Verde</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
                 <ID>59764201226574</ID>
                 <sku/>
                 <price>219.00</price>
@@ -675,17 +516,6 @@
                 <sale>No</sale>
                 <color>Blu</color>
                 <memoria>64GB</memoria>
-            </variant>
-            <variant>
-                <ID>59764201259342</ID>
-                <sku/>
-                <price>319.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu</color>
-                <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
@@ -699,17 +529,6 @@
         <brand>Apple</brand>
         <model>Apple iPhone 15 Pro Max Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59292147941710</ID>
-                <sku/>
-                <price>869.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Bianco</color>
-                <memoria>512GB</memoria>
-            </variant>
             <variant>
                 <ID>59287827022158</ID>
                 <sku/>
@@ -775,17 +594,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Sabbia</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59595804705102</ID>
-                <sku/>
-                <price>769.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Naturale</color>
                 <memoria>128GB</memoria>
             </variant>
         </variants>
@@ -867,17 +675,6 @@
                 <color>Grafite</color>
                 <memoria>128GB</memoria>
             </variant>
-            <variant>
-                <ID>59287156818254</ID>
-                <sku/>
-                <price>519.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Grafite</color>
-                <memoria>256GB</memoria>
-            </variant>
         </variants>
     </product>
     <product>
@@ -891,25 +688,14 @@
         <model>Apple iPhone 13 Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59757521764686</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Galassia</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59286914531662</ID>
+                <ID>59757521928526</ID>
                 <sku/>
                 <price>369.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
-                <color>Mezzanotte</color>
+                <color>Galassia</color>
                 <memoria>128GB</memoria>
             </variant>
             <variant>
@@ -922,17 +708,6 @@
                 <sale>No</sale>
                 <color>Mezzanotte</color>
                 <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59286914433358</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Rosa</color>
-                <memoria>128GB</memoria>
             </variant>
             <variant>
                 <ID>59286914466126</ID>
@@ -955,17 +730,6 @@
                 <sale>No</sale>
                 <color>Rosso</color>
                 <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59286914335054</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Verde</color>
-                <memoria>128GB</memoria>
             </variant>
             <variant>
                 <ID>59286914367822</ID>
@@ -1002,28 +766,6 @@
         <model>Apple iPhone 14 Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59757523337550</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Galassia</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757523370318</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
                 <ID>59287581917518</ID>
                 <sku/>
                 <price>419.00</price>
@@ -1033,17 +775,6 @@
                 <sale>No</sale>
                 <color>Viola</color>
                 <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59287582015822</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Viola</color>
-                <memoria>256GB</memoria>
             </variant>
             <variant>
                 <ID>59374981054798</ID>
@@ -1066,6 +797,17 @@
                 <sale>No</sale>
                 <color>Mezzanotte</color>
                 <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59956206895438</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Rosso</color>
+                <memoria>128GB</memoria>
             </variant>
             <variant>
                 <ID>59997749739854</ID>
@@ -1145,29 +887,6 @@
                 <sale>No</sale>
                 <color>Bianco Nuvola</color>
                 <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15837628465486</ID>
-        <name>Apple iPhone SE (2022) Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone SE 2022 ricondizionato&lt;/strong&gt; – Chip A15 Bionic e connettività 5G nel formato compatto più amato di AppleScopri l'Apple iPhone SE 2022 ricondizionato (terza generazione): l'iPhone più compatto e accessibile di Apple con il potente chip A15 Bionic, connettività 5G e display Retina HD da 4,7 pollici. Certificato e testato, è la scelta ideale per chi cerca le prestazioni dei moderni iPhone Pro in un formato tascabile e a un prezzo davvero conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-se-2022</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhoneSEblack-1.jpg?v=1780317512</imageURL>
-        <categories>Apple iPhone SE</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone SE (2022) Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59695439741262</ID>
-                <sku/>
-                <price>229.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Mezzanotte</color>
-                <memoria>128GB</memoria>
             </variant>
         </variants>
     </product>
