@@ -1,6 +1,29 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
+        <ID>15722871161166</ID>
+        <name>Apple iPhone 15 Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 ricondizionato&lt;/strong&gt; – Dynamic Island e USB-C per un'esperienza Apple moderna e conveniente Scopri l'Apple iPhone 15 ricondizionato: il primo iPhone della serie standard ad adottare il Dynamic Island e il connettore USB-C, insieme al potente chip A16 Bionic e a una fotocamera principale da 48 MP. Certificato e testato, rappresenta il punto di svolta nella gamma Apple standard, disponibile a un prezzo accessibile e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/apple-iphone-15</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15black-1.jpg?v=1780308414</imageURL>
+        <categories>Apple iPhone 15</categories>
+        <brand>Apple</brand>
+        <model>Apple iPhone 15 Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59287799103822</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Verde</color>
+                <memoria>128GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
         <ID>15738142359886</ID>
         <name>Apple iPhone 15 Pro Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 Pro ricondizionato&lt;/strong&gt; – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple.&lt;/p&gt;
@@ -21,17 +44,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Nero</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59292151906638</ID>
-                <sku/>
-                <price>719.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Naturale</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
@@ -93,17 +105,6 @@
         <model>Apple iPhone 17 Pro Max Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59871502664014</ID>
-                <sku/>
-                <price>1269.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu Intenso</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
                 <ID>59956215972174</ID>
                 <sku/>
                 <price>1269.00</price>
@@ -149,6 +150,17 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy A55 Ricondizionato</model>
         <variants>
+            <variant>
+                <ID>59695480897870</ID>
+                <sku/>
+                <price>229.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Awesome Iceblue</color>
+                <memoria>128GB</memoria>
+            </variant>
             <variant>
                 <ID>59710284824910</ID>
                 <sku/>
@@ -250,17 +262,6 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy S24 Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59759888531790</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Giallo Ambra</color>
-                <memoria>128GB</memoria>
-            </variant>
             <variant>
                 <ID>59759888793934</ID>
                 <sku/>
@@ -464,6 +465,17 @@
                 <memoria>64GB</memoria>
             </variant>
             <variant>
+                <ID>59288160731470</ID>
+                <sku/>
+                <price>269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
                 <ID>59288160928078</ID>
                 <sku/>
                 <price>219.00</price>
@@ -539,17 +551,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Nero</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59292147548494</ID>
-                <sku/>
-                <price>769.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Blu</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
