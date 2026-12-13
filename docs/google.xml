@@ -6,17 +6,17 @@
     <description>Feed prodotti ricondizionati per Google Merchant Center</description>
     
     <item>
-      <g:id>shopify_ZZ_15738142359886_59305024192846</g:id>
-      <g:item_group_id>15738142359886</g:item_group_id>
-      <title>Apple iPhone 15 Pro 256GB Ricondizionato Premium Titanio Nero - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 15 Pro ricondizionato – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple. Scopri l'Apple iPhone 15 Pro ricondizionato: il primo iPhone realizzato in titanio di grado aerospaziale, con il rivoluzionario chip A17 Pro, il tasto Azione personalizzabile e il connettore USB-C con supporto USB 3. Certificato e testato, offre prestazioni da console di gioco, un sistema fotografico a tripla fotocamera di livello professionale e una costruzione premium, il tutto a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-15-pro?variant=59305024192846</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Problack-1.jpg?v=1780305681</g:image_link>
+      <g:id>shopify_ZZ_15722871161166_59287799103822</g:id>
+      <g:item_group_id>15722871161166</g:item_group_id>
+      <title>Apple iPhone 15 128GB Ricondizionato Premium Verde - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 15 ricondizionato – Dynamic Island e USB-C per un'esperienza Apple moderna e conveniente Scopri l'Apple iPhone 15 ricondizionato: il primo iPhone della serie standard ad adottare il Dynamic Island e il connettore USB-C, insieme al potente chip A16 Bionic e a una fotocamera principale da 48 MP. Certificato e testato, rappresenta il punto di svolta nella gamma Apple standard, disponibile a un prezzo accessibile e in ottica sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-15?variant=59287799103822</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15green-1.jpg?v=1780308614</g:image_link>
       <g:condition>refurbished</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>719.00 EUR</g:price>
+      <g:price>469.00 EUR</g:price>
       <g:brand>Apple</g:brand>
-      <g:color>Titanio Nero</g:color>
+      <g:color>Verde</g:color>
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>267</g:google_product_category>
       <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
@@ -28,22 +28,22 @@
         <g:country>IT</g:country>
         <g:price>0.00 EUR</g:price>
       </g:shipping>
-      <g:custom_label_0>600-799</g:custom_label_0>
-      <g:custom_label_1>iphone-pro</g:custom_label_1>
-      <g:custom_label_2>Apple iPhone 15 Pro</g:custom_label_2>
+      <g:custom_label_0>400-599</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 15</g:custom_label_2>
     </item>
     <item>
-      <g:id>shopify_ZZ_15738142359886_59292151906638</g:id>
+      <g:id>shopify_ZZ_15738142359886_59305024192846</g:id>
       <g:item_group_id>15738142359886</g:item_group_id>
-      <title>Apple iPhone 15 Pro 256GB Ricondizionato Premium Titanio Naturale - Batteria Nuova</title>
+      <title>Apple iPhone 15 Pro 256GB Ricondizionato Premium Titanio Nero - Batteria Nuova</title>
       <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 15 Pro ricondizionato – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple. Scopri l'Apple iPhone 15 Pro ricondizionato: il primo iPhone realizzato in titanio di grado aerospaziale, con il rivoluzionario chip A17 Pro, il tasto Azione personalizzabile e il connettore USB-C con supporto USB 3. Certificato e testato, offre prestazioni da console di gioco, un sistema fotografico a tripla fotocamera di livello professionale e una costruzione premium, il tutto a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-15-pro?variant=59292151906638</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Protitanionaturale-1.jpg?v=1780305823</g:image_link>
+      <link>https://www.riparalo.com/products/apple-iphone-15-pro?variant=59305024192846</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Problack-1.jpg?v=1780305681</g:image_link>
       <g:condition>refurbished</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>719.00 EUR</g:price>
       <g:brand>Apple</g:brand>
-      <g:color>Titanio Naturale</g:color>
+      <g:color>Titanio Nero</g:color>
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>267</g:google_product_category>
       <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
@@ -85,33 +85,6 @@
       <g:custom_label_0>fino-400</g:custom_label_0>
       <g:custom_label_1>iphone-mini</g:custom_label_1>
       <g:custom_label_2>Apple iPhone 12 mini</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15874168488270_59871502664014</g:id>
-      <g:item_group_id>15874168488270</g:item_group_id>
-      <title>Apple iPhone 17 Pro Max 256GB Ricondizionato Premium Blu Intenso - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 17 Pro Max ricondizionato – Il top di gamma Apple con display da 6,9 pollici, chip A19 Pro, zoom ottico 8x e batteria record da 5.088 mAh Scopri l'Apple iPhone 17 Pro Max ricondizionato: il top di gamma assoluto della lineup Apple 2025, con il rivoluzionario design unibody in alluminio forgiato, display Super Retina XDR ProMotion da 6,9 pollici, chip A19 Pro con camera di vapore integrata, sistema a tripla fotocamera Pro Fusion da 48 MP con teleobiettivo tetraprisma e zoom di qualità ottica fino a 8x, e la batteria più capiente mai montata su un iPhone. Certificato e testato, rappresenta il massimo della tecnologia Apple disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-17-pro-max?variant=59871502664014</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone17promaxblu-1.jpg?v=1789459649</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>1269.00 EUR</g:price>
-      <g:brand>Apple</g:brand>
-      <g:color>Blu Intenso</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>1000-plus</g:custom_label_0>
-      <g:custom_label_1>iphone-pro-max</g:custom_label_1>
-      <g:custom_label_2>Apple iPhone 17 Pro Max</g:custom_label_2>
     </item>
     <item>
       <g:id>shopify_ZZ_15874168488270_59956215972174</g:id>
@@ -166,6 +139,33 @@
       <g:custom_label_0>400-599</g:custom_label_0>
       <g:custom_label_1>iphone-pro-max</g:custom_label_1>
       <g:custom_label_2>Apple iPhone 13 Pro Max</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15837633937742_59695480897870</g:id>
+      <g:item_group_id>15837633937742</g:item_group_id>
+      <title>Samsung Galaxy A55 128GB Ricondizionato Premium Awesome Iceblue - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy A55 5G ricondizionato – Design premium con cornice metallica, chip Exynos 1480 e batteria da 5.000 mAh per la fascia media del 2024 Scopri il Samsung Galaxy A55 5G ricondizionato: lo smartphone Android di fascia media del 2024 con design rinnovato dalla cornice metallica piatta, chip Exynos 1480, display Super AMOLED da 6,6 pollici, tripla fotocamera con sensore principale da 50 MP con OIS e batteria da 5.000 mAh. Certificato e testato, offre un ottimo equilibrio tra design, prestazioni e autonomia, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
+      <link>https://www.riparalo.com/products/samsung-galaxy-a55?variant=59695480897870</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/a55iceblu-1.jpg?v=1796821271</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>229.00 EUR</g:price>
+      <g:brand>Samsung</g:brand>
+      <g:color>Awesome Iceblue</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>samsung</g:custom_label_1>
+      <g:custom_label_2>Samsung Galaxy A55</g:custom_label_2>
     </item>
     <item>
       <g:id>shopify_ZZ_15837633937742_59710284824910</g:id>
@@ -355,33 +355,6 @@
       <g:custom_label_0>400-599</g:custom_label_0>
       <g:custom_label_1>samsung</g:custom_label_1>
       <g:custom_label_2>Samsung Galaxy S22 Ultra 5G</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15851056431438_59759888531790</g:id>
-      <g:item_group_id>15851056431438</g:item_group_id>
-      <title>Samsung Galaxy S24 128GB Ricondizionato Premium Giallo Ambra - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S24 ricondizionato – Galaxy AI e chip Snapdragon 8 Gen 3 nel flagship compatto del 2024. Samsung Galaxy S24 ricondizionato – Galaxy AI e chip Snapdragon 8 Gen 3 nel flagship compatto del 2024 Scopri il Samsung Galaxy S24 ricondizionato: lo smartphone Android di punta del 2024 in formato compatto, con il potente chip Snapdragon 8 Gen 3 ottimizzato per Samsung, Galaxy AI integrata per funzionalità di intelligenza artificiale avanzate e display Dynamic AMOLED 2X da 6,2 pollici con luminosità fino a 2600 nit. Certificato e testato, offre prestazioni flagship in un design tascabile e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-s24?variant=59759888531790</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S24onyxyello-1.jpg?v=1780067462</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>419.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Giallo Ambra</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>400-599</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy S24</g:custom_label_2>
     </item>
     <item>
       <g:id>shopify_ZZ_15851056431438_59759888793934</g:id>
@@ -762,6 +735,33 @@
       <g:custom_label_2>Apple iPhone 12</g:custom_label_2>
     </item>
     <item>
+      <g:id>shopify_ZZ_15738162053454_59288160731470</g:id>
+      <g:item_group_id>15738162053454</g:item_group_id>
+      <title>Apple iPhone 12 128GB Ricondizionato Premium Nero - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 12 ricondizionato – Il primo iPhone 5G a un prezzo ancora più accessibile Scopri l'Apple iPhone 12 ricondizionato: il primo iPhone con connettività 5G e design piatto iconico, dotato del potente chip A14 Bionic, display Super Retina XDR OLED da 6,1 pollici e supporto MagSafe. Certificato e testato, è la scelta ideale per chi vuole entrare nell'ecosistema Apple con uno smartphone moderno, affidabile e sostenibile a un prezzo conveniente.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-12?variant=59288160731470</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone12black-1.jpg?v=1780321500</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>269.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Nero</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 12</g:custom_label_2>
+    </item>
+    <item>
       <g:id>shopify_ZZ_15738162053454_59288160928078</g:id>
       <g:item_group_id>15738162053454</g:item_group_id>
       <title>Apple iPhone 12 64GB Ricondizionato Premium Bianco - Batteria Nuova</title>
@@ -908,33 +908,6 @@
       <g:price>769.00 EUR</g:price>
       <g:brand>Apple</g:brand>
       <g:color>Titanio Nero</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>600-799</g:custom_label_0>
-      <g:custom_label_1>iphone-pro-max</g:custom_label_1>
-      <g:custom_label_2>Apple iPhone 15 Pro Max</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15738144850254_59292147548494</g:id>
-      <g:item_group_id>15738144850254</g:item_group_id>
-      <title>Apple iPhone 15 Pro Max 256GB Ricondizionato Premium Titanio Blu - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 15 Pro Max ricondizionato – Titanio, zoom ottico 5x e chip A17 Pro per l'iPhone più avanzato di sempre Scopri l'Apple iPhone 15 Pro Max ricondizionato: il top di gamma assoluto della lineup Apple 2023, con scocca in titanio di grado aerospaziale, il potente chip A17 Pro, il teleobiettivo con zoom ottico 5x esclusivo e il connettore USB-C con supporto USB 3. Certificato e testato, offre il massimo in termini di fotografia, prestazioni e autonomia, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-15-pro-max?variant=59292147548494</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Promaxbluetitanium-1.jpg?v=1780308022</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>769.00 EUR</g:price>
-      <g:brand>Apple</g:brand>
-      <g:color>Titanio Blu</g:color>
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>267</g:google_product_category>
       <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
