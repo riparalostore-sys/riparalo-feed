@@ -1,48 +1,71 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
-        <ID>15851056562510</ID>
-        <name>Samsung Galaxy S25 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S25 ricondizionato&lt;/strong&gt; – Intelligenza artificiale avanzata e prestazioni flagship a prezzo accessibileSamsung Galaxy S25 ricondizionato – Intelligenza artificiale avanzata e prestazioni flagship a prezzo accessibile Scopri il Samsung Galaxy S25 ricondizionato: lo smartphone Android di punta del 2025, dotato del potente chip Snapdragon 8 Elite, Galaxy AI per funzionalità di intelligenza artificiale avanzate e un display Dynamic AMOLED 2X da 6,2 pollici. Certificato e testato, rappresenta il top della tecnologia Samsung disponibile a un prezzo conveniente e in ottica sostenibile. &lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s25</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/SamsungS25blu-1.jpg?v=1780326475</imageURL>
-        <categories>Samsung Galaxy S25</categories>
+        <ID>15851055808846</ID>
+        <name>Samsung Galaxy S21 Plus 5G Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S21 Plus 5G Samsung Galaxy S21+ 5G ricondizionato &lt;/strong&gt;– Display Dynamic AMOLED 2X da 6,7 pollici, chip Exynos 2100 e tripla fotocamera per il flagship Samsung dal formato generoso del 2021 Scopri il Samsung Galaxy S21+ 5G ricondizionato: lo smartphone Android di fascia alta del 2021 con display Dynamic AMOLED 2X da 6,7 pollici con frequenza di aggiornamento adattiva a 120Hz, chip Exynos 2100 e tripla fotocamera con teleobiettivo da 64 MP. Certificato e testato, offre prestazioni flagship in un formato generoso e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-s21-plus-5g</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S21Plus5Gnero-1.jpg?v=1797861052</imageURL>
+        <categories>Samsung Galaxy S21</categories>
         <brand>Samsung</brand>
-        <model>Samsung Galaxy S25 Ricondizionato</model>
+        <model>Samsung Galaxy S21 Plus 5G Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59759889187150</ID>
+                <ID>59990425436494</ID>
                 <sku/>
-                <price>619.00</price>
+                <price>319.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
-                <color>Mint</color>
+                <color>Nero Phantom</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
     </product>
     <product>
-        <ID>15901944185166</ID>
-        <name>Apple iPhone 17 Air Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 17 Air ricondizionato &lt;/strong&gt;– L'iPhone più sottile di sempre con scocca in titanio, chip A19 Pro e display Super Retina XDR da 6,5 pollici Scopri l'Apple iPhone 17 Air ricondizionato: il modello più sottile e leggero mai realizzato da Apple, con soli 5,64 mm di spessore e 165 grammi di peso, scocca in titanio, chip A19 Pro, display Super Retina XDR ProMotion da 6,5 pollici e fotocamera Fusion da 48 MP. Certificato e testato, inaugura una nuova categoria nella gamma iPhone che unisce design ultrasottile, prestazioni Pro e Apple Intelligence, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-17-air</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone17Airnero-2.jpg?v=1782812180</imageURL>
-        <categories>Apple iPhone 17</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 17 Air Ricondizionato</model>
+        <ID>16054733898062</ID>
+        <name>Samsung Galaxy Z Fold8 Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy Z Fold8 ricondizionato&lt;/strong&gt; – Pieghevole con display interno da 7,6" in formato 4:3, Snapdragon 8 Elite Gen 5 e soli 201 grammi Scopri il Samsung Galaxy Z Fold8 ricondizionato: il nuovo pieghevole a libro di Samsung, certificato e testato. È più largo e leggero dei Fold precedenti, ed è pensato per streaming, social e multitasking. Ha un display interno da 7,6 pollici, uno schermo esterno da 5,5 pollici in stile passaporto, il processore Snapdragon 8 Elite Gen 5 for Galaxy e una doppia fotocamera da 50 MP. Galaxy AI e One UI 9 completano la dotazione: un top di gamma che diventa più conveniente e sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-z-fold8</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/ZFold8Graphite-1.jpg?v=1797860815</imageURL>
+        <categories>Samsung Galaxy Z Fold 8</categories>
+        <brand>Riparalo Store</brand>
+        <model>Samsung Galaxy Z Fold8 Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59990421373262</ID>
+                <ID>60794566705486</ID>
                 <sku/>
-                <price>991.13</price>
+                <price>1319.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
-                <color>Azzurro Cielo</color>
+                <color>Grafite</color>
                 <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>16386048065870</ID>
+        <name>Samsung Galaxy S21 FE 5G Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S21 FE 5G ricondizionato&lt;/strong&gt; – Display 120 Hz, tripla fotocamera con zoom 3x e Exynos 2100 Scopri il Samsung Galaxy S21 FE 5G ricondizionato: uno smartphone certificato e testato che porta l'esperienza della serie Galaxy S21 a un prezzo accessibile. Ha un display Dynamic AMOLED 2X da 6,4 pollici a 120 Hz, il processore Exynos 2100 a 5 nm, una tripla fotocamera con teleobiettivo 3x e una selfie camera da 32 MP. Con certificazione IP68, connettività 5G e ricarica wireless, offre caratteristiche da top di gamma, convenienti e sostenibili.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-s21-fe-5g</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S21FE55graphite-1.jpg?v=1797860500</imageURL>
+        <categories>Samsung Galaxy S21</categories>
+        <brand>Riparalo Store</brand>
+        <model>Samsung Galaxy S21 FE 5G Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>62230495297870</ID>
+                <sku/>
+                <price>169.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Grafite</color>
+                <memoria>128GB</memoria>
             </variant>
         </variants>
     </product>
@@ -569,29 +592,6 @@
                 <sale>No</sale>
                 <color>Burgundy</color>
                 <memoria>256GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15851056267598</ID>
-        <name>Samsung Galaxy S23 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 ricondizionato &lt;/strong&gt;– Prestazioni flagship con chip Snapdragon 8 Gen 2 e fotocamera da 50 MPSamsung Galaxy S23 ricondizionato – Prestazioni flagship con chip Snapdragon 8 Gen 2 e fotocamera da 50 MP Scopri il Samsung Galaxy S23 ricondizionato: lo smartphone Android di punta del 2023 con il potente chip Snapdragon 8 Gen 2 ottimizzato per Samsung, display Dynamic AMOLED 2X da 6,1 pollici e sistema fotografico avanzato con fotocamera principale da 50 MP. Certificato e testato, offre prestazioni eccellenti in un form factor compatto e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/samsung-galaxy-s23</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S23green-1.jpg?v=1780320213</imageURL>
-        <categories>Samsung Galaxy S23</categories>
-        <brand>Samsung</brand>
-        <model>Samsung Galaxy S23 Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59759887548750</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Nero Phantom</color>
-                <memoria>128GB</memoria>
             </variant>
         </variants>
     </product>
