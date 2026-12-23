@@ -6,17 +6,44 @@
     <description>Feed prodotti ricondizionati per Google Merchant Center</description>
     
     <item>
-      <g:id>shopify_ZZ_15851055808846_59990425436494</g:id>
-      <g:item_group_id>15851055808846</g:item_group_id>
-      <title>Samsung Galaxy S21 Plus 5G 256GB Ricondizionato Premium Nero Phantom - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S21 Plus 5G Samsung Galaxy S21+ 5G ricondizionato – Display Dynamic AMOLED 2X da 6,7 pollici, chip Exynos 2100 e tripla fotocamera per il flagship Samsung dal formato generoso del 2021 Scopri il Samsung Galaxy S21+ 5G ricondizionato: lo smartphone Android di fascia alta del 2021 con display Dynamic AMOLED 2X da 6,7 pollici con frequenza di aggiornamento adattiva a 120Hz, chip Exynos 2100 e tripla fotocamera con teleobiettivo da 64 MP. Certificato e testato, offre prestazioni flagship in un formato generoso e raffinato, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-s21-plus-5g?variant=59990425436494</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S21Plus5Gnero-1.jpg?v=1797861052</g:image_link>
+      <g:id>shopify_ZZ_15729132175694_59757523403086</g:id>
+      <g:item_group_id>15729132175694</g:item_group_id>
+      <title>Apple iPhone 14 128GB Ricondizionato Premium Blu - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Scopri l'Apple iPhone 14 ricondizionato: uno smartphone certificato e testato che introduce funzionalità di sicurezza innovative come il Rilevamento incidenti e la connettività via satellite per le emergenze, abbinato a un display Super Retina XDR da 6,1 pollici e al collaudato chip A15 Bionic. La scelta intelligente per chi vuole un iPhone affidabile, moderno e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-14?variant=59757523403086</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14blu-1.jpg?v=1780309323</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>419.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Blu</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>400-599</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 14</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15791391736142_59757508821326</g:id>
+      <g:item_group_id>15791391736142</g:item_group_id>
+      <title>Apple iPhone 11 Pro Max 256GB Ricondizionato Premium Grigio Siderale - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 11 Pro Max ricondizionato – Il più grande e autonomo iPhone Pro con tripla fotocamera e display Super Retina XDR da 6,5 polliciApple iPhone 11 Pro Max ricondizionato – Il più grande e autonomo iPhone Pro con tripla fotocamera e display Super Retina XDR da 6,5 pollici Scopri l'Apple iPhone 11 Pro Max ricondizionato: il top di gamma assoluto della lineup Apple 2019, con il display Super Retina XDR OLED da 6,5 pollici, sistema a tripla fotocamera professionale, chip A13 Bionic e la migliore autonomia mai offerta da un iPhone fino a quel momento. Certificato e testato, rappresenta il massimo della tecnologia Apple del 2019, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-11-pro-max?variant=59757508821326</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone11Promaxblack-1.jpg?v=1780482601</g:image_link>
       <g:condition>refurbished</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>319.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Nero Phantom</g:color>
+      <g:brand>Apple</g:brand>
+      <g:color>Grigio Siderale</g:color>
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>267</g:google_product_category>
       <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
@@ -29,8 +56,8 @@
         <g:price>0.00 EUR</g:price>
       </g:shipping>
       <g:custom_label_0>fino-400</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy S21 Plus 5G</g:custom_label_2>
+      <g:custom_label_1>iphone-pro-max</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 11 Pro Max</g:custom_label_2>
     </item>
     <item>
       <g:id>shopify_ZZ_16054733898062_60794566705486</g:id>
@@ -249,33 +276,6 @@
       <g:custom_label_2>Apple iPhone 15 Pro Max</g:custom_label_2>
     </item>
     <item>
-      <g:id>shopify_ZZ_16377831686478_62197067022670</g:id>
-      <g:item_group_id>16377831686478</g:item_group_id>
-      <title>Samsung Galaxy A16 128GB Ricondizionato Premium Nero - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy A16 ricondizionato – Display Super AMOLED da 6,7", tripla fotocamera da 50 MP e batteria da 5.000 mAh Scopri il Samsung Galaxy A16 ricondizionato: uno smartphone Samsung certificato e testato, pensato per chi cerca un dispositivo affidabile per l'uso di tutti i giorni a un prezzo davvero accessibile. Ha un ampio display Super AMOLED FHD+ da 6,7 pollici a 90 Hz, il processore MediaTek Helio G99 a 6 nm, una tripla fotocamera da 50 MP e una batteria da 5.000 mAh con ricarica rapida. È una scelta essenziale, conveniente e sostenibile, con il supporto software di lunga durata tipico dei Galaxy recenti.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-a16?variant=62197067022670</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/A16nero-1.jpg?v=1797507521</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>179.00 EUR</g:price>
-      <g:brand>Riparalo Store</g:brand>
-      <g:color>Nero</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>fino-400</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy A16</g:custom_label_2>
-    </item>
-    <item>
       <g:id>shopify_ZZ_15851055841614_59759882273102</g:id>
       <g:item_group_id>15851055841614</g:item_group_id>
       <title>Samsung Galaxy S22 128GB Ricondizionato Premium Bora Purple - Batteria Nuova</title>
@@ -434,33 +434,6 @@
         <g:price>0.00 EUR</g:price>
       </g:shipping>
       <g:custom_label_0>800-999</g:custom_label_0>
-      <g:custom_label_1>samsung</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy S25 Ultra</g:custom_label_2>
-    </item>
-    <item>
-      <g:id>shopify_ZZ_15738720846158_59757543850318</g:id>
-      <g:item_group_id>15738720846158</g:item_group_id>
-      <title>Samsung Galaxy S25 Ultra 256GB Ricondizionato Premium Titanio Nero - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy S25 Ultra ricondizionato – Il flagship definitivo con S Pen integrata e intelligenza artificiale avanzata Scopri il Samsung Galaxy S25 Ultra ricondizionato: il top di gamma assoluto Samsung del 2025, con display Dynamic AMOLED 2X da 6,9 pollici, S Pen integrata, chip Snapdragon 8 Elite e fotocamera principale da 200 MP. Certificato e testato, offre il massimo in termini di produttività, fotografia e intelligenza artificiale, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-s25-ultra?variant=59757543850318</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/S25ultranero-1.jpg?v=1780492196</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>769.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Titanio Nero</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>600-799</g:custom_label_0>
       <g:custom_label_1>samsung</g:custom_label_1>
       <g:custom_label_2>Samsung Galaxy S25 Ultra</g:custom_label_2>
     </item>
@@ -951,33 +924,6 @@
       <g:custom_label_2>Samsung Galaxy Z Flip 7</g:custom_label_2>
     </item>
     <item>
-      <g:id>shopify_ZZ_15837641539918_60794565951822</g:id>
-      <g:item_group_id>15837641539918</g:item_group_id>
-      <title>Samsung Galaxy Z Flip 7 256GB Ricondizionato Premium Blue Shadow - Batteria Nuova</title>
-      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Samsung Galaxy Z Flip7 5G ricondizionato – Il pieghevole compatto con display esterno edge-to-edge da 4,1 pollici e batteria da 4.300 mAh Scopri il Samsung Galaxy Z Flip7 5G ricondizionato: lo smartphone pieghevole a conchiglia di ultima generazione con il rivoluzionario display esterno edge-to-edge da 4,1 pollici senza cornice, chip Exynos 2500, batteria da 4.300 mAh la più capiente mai integrata in un Galaxy Z Flip e Galaxy AI di nuova generazione. Certificato e testato, rappresenta il pieghevole compatto più evoluto di Samsung, disponibile a un prezzo conveniente e in ottica sostenibile.</description>
-      <link>https://www.riparalo.com/products/samsung-galaxy-z-flip-7?variant=60794565951822</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/GalaxyZFlip7blu-3.jpg?v=1789371112</g:image_link>
-      <g:condition>refurbished</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:price>719.00 EUR</g:price>
-      <g:brand>Samsung</g:brand>
-      <g:color>Blue Shadow</g:color>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>267</g:google_product_category>
-      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
-      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
-      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
-      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
-      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
-      <g:shipping>
-        <g:country>IT</g:country>
-        <g:price>0.00 EUR</g:price>
-      </g:shipping>
-      <g:custom_label_0>600-799</g:custom_label_0>
-      <g:custom_label_1>samsung-flip</g:custom_label_1>
-      <g:custom_label_2>Samsung Galaxy Z Flip 7</g:custom_label_2>
-    </item>
-    <item>
       <g:id>shopify_ZZ_15837641539918_62230496870734</g:id>
       <g:item_group_id>15837641539918</g:item_group_id>
       <title>Samsung Galaxy Z Flip 7 256GB Ricondizionato Premium Coralred - Batteria Nuova</title>
@@ -1086,6 +1032,87 @@
       <g:custom_label_2>Apple iPhone 12</g:custom_label_2>
     </item>
     <item>
+      <g:id>shopify_ZZ_15738162053454_59288161026382</g:id>
+      <g:item_group_id>15738162053454</g:item_group_id>
+      <title>Apple iPhone 12 128GB Ricondizionato Premium Bianco - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 12 ricondizionato – Il primo iPhone 5G a un prezzo ancora più accessibile Scopri l'Apple iPhone 12 ricondizionato: il primo iPhone con connettività 5G e design piatto iconico, dotato del potente chip A14 Bionic, display Super Retina XDR OLED da 6,1 pollici e supporto MagSafe. Certificato e testato, è la scelta ideale per chi vuole entrare nell'ecosistema Apple con uno smartphone moderno, affidabile e sostenibile a un prezzo conveniente.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-12?variant=59288161026382</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone12white-1.jpg?v=1780321550</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>269.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Bianco</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 12</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15738162053454_59975468384590</g:id>
+      <g:item_group_id>15738162053454</g:item_group_id>
+      <title>Apple iPhone 12 128GB Ricondizionato Premium Rosso - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 12 ricondizionato – Il primo iPhone 5G a un prezzo ancora più accessibile Scopri l'Apple iPhone 12 ricondizionato: il primo iPhone con connettività 5G e design piatto iconico, dotato del potente chip A14 Bionic, display Super Retina XDR OLED da 6,1 pollici e supporto MagSafe. Certificato e testato, è la scelta ideale per chi vuole entrare nell'ecosistema Apple con uno smartphone moderno, affidabile e sostenibile a un prezzo conveniente.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-12?variant=59975468384590</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone12red-1.jpg?v=1780321880</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>269.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Rosso</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 12</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15738162053454_59288122949966</g:id>
+      <g:item_group_id>15738162053454</g:item_group_id>
+      <title>Apple iPhone 12 128GB Ricondizionato Premium Verde - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 12 ricondizionato – Il primo iPhone 5G a un prezzo ancora più accessibile Scopri l'Apple iPhone 12 ricondizionato: il primo iPhone con connettività 5G e design piatto iconico, dotato del potente chip A14 Bionic, display Super Retina XDR OLED da 6,1 pollici e supporto MagSafe. Certificato e testato, è la scelta ideale per chi vuole entrare nell'ecosistema Apple con uno smartphone moderno, affidabile e sostenibile a un prezzo conveniente.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-12?variant=59288122949966</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone12green-1.jpg?v=1780321950</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>269.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Verde</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 12</g:custom_label_2>
+    </item>
+    <item>
       <g:id>shopify_ZZ_15738162053454_59764201226574</g:id>
       <g:item_group_id>15738162053454</g:item_group_id>
       <title>Apple iPhone 12 64GB Ricondizionato Premium Blu - Batteria Nuova</title>
@@ -1095,6 +1122,33 @@
       <g:condition>refurbished</g:condition>
       <g:availability>in_stock</g:availability>
       <g:price>219.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Blu</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 12</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15738162053454_59764201292110</g:id>
+      <g:item_group_id>15738162053454</g:item_group_id>
+      <title>Apple iPhone 12 128GB Ricondizionato Premium Blu - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 12 ricondizionato – Il primo iPhone 5G a un prezzo ancora più accessibile Scopri l'Apple iPhone 12 ricondizionato: il primo iPhone con connettività 5G e design piatto iconico, dotato del potente chip A14 Bionic, display Super Retina XDR OLED da 6,1 pollici e supporto MagSafe. Certificato e testato, è la scelta ideale per chi vuole entrare nell'ecosistema Apple con uno smartphone moderno, affidabile e sostenibile a un prezzo conveniente.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-12?variant=59764201292110</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone12blu-1.jpg?v=1780322044</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>269.00 EUR</g:price>
       <g:brand>Apple</g:brand>
       <g:color>Blu</g:color>
       <g:identifier_exists>no</g:identifier_exists>
@@ -1221,6 +1275,114 @@
       <g:custom_label_2>Apple iPhone 16 Pro Max</g:custom_label_2>
     </item>
     <item>
+      <g:id>shopify_ZZ_15729133453646_59286914531662</g:id>
+      <g:item_group_id>15729133453646</g:item_group_id>
+      <title>Apple iPhone 13 128GB Ricondizionato Premium Mezzanotte - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 13 ricondizionato – Prestazioni top a prezzo accessibile Scopri l'Apple iPhone 13 ricondizionato: un dispositivo certificato e testato, perfetto per chi vuole uno smartphone Apple di fascia alta a un prezzo conveniente. Con il potente chip A15 Bionic, un display Super Retina XDR da 6,1 pollici e un sistema fotografico avanzato, l'iPhone 13 ricondizionato garantisce un'esperienza d'uso fluida, affidabile e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-13?variant=59286914531662</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone13midnight-1.jpg?v=1780316112</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>369.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Mezzanotte</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 13</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15729133453646_59286914433358</g:id>
+      <g:item_group_id>15729133453646</g:item_group_id>
+      <title>Apple iPhone 13 128GB Ricondizionato Premium Rosa - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 13 ricondizionato – Prestazioni top a prezzo accessibile Scopri l'Apple iPhone 13 ricondizionato: un dispositivo certificato e testato, perfetto per chi vuole uno smartphone Apple di fascia alta a un prezzo conveniente. Con il potente chip A15 Bionic, un display Super Retina XDR da 6,1 pollici e un sistema fotografico avanzato, l'iPhone 13 ricondizionato garantisce un'esperienza d'uso fluida, affidabile e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-13?variant=59286914433358</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone13pink-1.jpg?v=1780316319</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>369.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Rosa</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 13</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15729133453646_59286914466126</g:id>
+      <g:item_group_id>15729133453646</g:item_group_id>
+      <title>Apple iPhone 13 256GB Ricondizionato Premium Rosa - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 13 ricondizionato – Prestazioni top a prezzo accessibile Scopri l'Apple iPhone 13 ricondizionato: un dispositivo certificato e testato, perfetto per chi vuole uno smartphone Apple di fascia alta a un prezzo conveniente. Con il potente chip A15 Bionic, un display Super Retina XDR da 6,1 pollici e un sistema fotografico avanzato, l'iPhone 13 ricondizionato garantisce un'esperienza d'uso fluida, affidabile e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-13?variant=59286914466126</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone13pink-1.jpg?v=1780316319</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>419.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Rosa</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>400-599</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 13</g:custom_label_2>
+    </item>
+    <item>
+      <g:id>shopify_ZZ_15729133453646_59956202209614</g:id>
+      <g:item_group_id>15729133453646</g:item_group_id>
+      <title>Apple iPhone 13 128GB Ricondizionato Premium Rosso - Batteria Nuova</title>
+      <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 13 ricondizionato – Prestazioni top a prezzo accessibile Scopri l'Apple iPhone 13 ricondizionato: un dispositivo certificato e testato, perfetto per chi vuole uno smartphone Apple di fascia alta a un prezzo conveniente. Con il potente chip A15 Bionic, un display Super Retina XDR da 6,1 pollici e un sistema fotografico avanzato, l'iPhone 13 ricondizionato garantisce un'esperienza d'uso fluida, affidabile e sostenibile.</description>
+      <link>https://www.riparalo.com/products/apple-iphone-13?variant=59956202209614</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone13red-1.jpg?v=1780316369</g:image_link>
+      <g:condition>refurbished</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>369.00 EUR</g:price>
+      <g:brand>Apple</g:brand>
+      <g:color>Rosso</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>267</g:google_product_category>
+      <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
+      <g:product_highlight>Batteria nuova inclusa, autonomia al 100%</g:product_highlight>
+      <g:product_highlight>Garanzia 24 mesi</g:product_highlight>
+      <g:product_highlight>Spedizione Express gratuita e tracciata in 24/72 ore</g:product_highlight>
+      <g:product_highlight>Pagamento anche in 3 rate con Klarna</g:product_highlight>
+      <g:shipping>
+        <g:country>IT</g:country>
+        <g:price>0.00 EUR</g:price>
+      </g:shipping>
+      <g:custom_label_0>fino-400</g:custom_label_0>
+      <g:custom_label_1>iphone</g:custom_label_1>
+      <g:custom_label_2>Apple iPhone 13</g:custom_label_2>
+    </item>
+    <item>
       <g:id>shopify_ZZ_15729133453646_59871482675534</g:id>
       <g:item_group_id>15729133453646</g:item_group_id>
       <title>Apple iPhone 13 256GB Ricondizionato Premium Rosso - Batteria Nuova</title>
@@ -1248,17 +1410,17 @@
       <g:custom_label_2>Apple iPhone 13</g:custom_label_2>
     </item>
     <item>
-      <g:id>shopify_ZZ_15729133453646_59286914367822</g:id>
+      <g:id>shopify_ZZ_15729133453646_59757521797454</g:id>
       <g:item_group_id>15729133453646</g:item_group_id>
-      <title>Apple iPhone 13 256GB Ricondizionato Premium Verde - Batteria Nuova</title>
+      <title>Apple iPhone 13 128GB Ricondizionato Premium Blu - Batteria Nuova</title>
       <description>Ricondizionato in condizioni Premium (grado Best Prime) con batteria nuova al 100% e garanzia di 24 mesi. Spedizione Express gratuita e tracciata in 24/72 ore. Apple iPhone 13 ricondizionato – Prestazioni top a prezzo accessibile Scopri l'Apple iPhone 13 ricondizionato: un dispositivo certificato e testato, perfetto per chi vuole uno smartphone Apple di fascia alta a un prezzo conveniente. Con il potente chip A15 Bionic, un display Super Retina XDR da 6,1 pollici e un sistema fotografico avanzato, l'iPhone 13 ricondizionato garantisce un'esperienza d'uso fluida, affidabile e sostenibile.</description>
-      <link>https://www.riparalo.com/products/apple-iphone-13?variant=59286914367822</link>
-      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone13green-1.jpg?v=1780316427</g:image_link>
+      <link>https://www.riparalo.com/products/apple-iphone-13?variant=59757521797454</link>
+      <g:image_link>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone13blu-1.jpg?v=1780316475</g:image_link>
       <g:condition>refurbished</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>419.00 EUR</g:price>
+      <g:price>369.00 EUR</g:price>
       <g:brand>Apple</g:brand>
-      <g:color>Verde</g:color>
+      <g:color>Blu</g:color>
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>267</g:google_product_category>
       <g:product_highlight>Condizioni Premium: grado Best Prime, estetica come nuova</g:product_highlight>
@@ -1270,7 +1432,7 @@
         <g:country>IT</g:country>
         <g:price>0.00 EUR</g:price>
       </g:shipping>
-      <g:custom_label_0>400-599</g:custom_label_0>
+      <g:custom_label_0>fino-400</g:custom_label_0>
       <g:custom_label_1>iphone</g:custom_label_1>
       <g:custom_label_2>Apple iPhone 13</g:custom_label_2>
     </item>
