@@ -592,17 +592,6 @@
         <model>Apple iPhone 17 Pro Max Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59871502664014</ID>
-                <sku/>
-                <price>1269.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu Intenso</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
                 <ID>59956215972174</ID>
                 <sku/>
                 <price>1269.00</price>
@@ -950,28 +939,6 @@
         <model>Apple iPhone 13 Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59286914531662</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Mezzanotte</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
-                <ID>59286914433358</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Rosa</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
                 <ID>59286914466126</ID>
                 <sku/>
                 <price>419.00</price>
@@ -981,17 +948,6 @@
                 <sale>No</sale>
                 <color>Rosa</color>
                 <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59956202209614</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Rosso</color>
-                <memoria>128GB</memoria>
             </variant>
             <variant>
                 <ID>59871482675534</ID>
