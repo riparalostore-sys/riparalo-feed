@@ -307,31 +307,6 @@
         </variants>
     </product>
     <product>
-        <ID>15738142359886</ID>
-        <name>Apple iPhone 15 Pro Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 Pro ricondizionato&lt;/strong&gt; – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple.&lt;/p&gt;
-&lt;p&gt;Scopri l'Apple iPhone 15 Pro ricondizionato: il primo iPhone realizzato in titanio di grado aerospaziale, con il rivoluzionario chip A17 Pro, il tasto Azione personalizzabile e il connettore USB-C con supporto USB 3.&lt;/p&gt;
-&lt;p&gt;Certificato e testato, offre prestazioni da console di gioco, un sistema fotografico a tripla fotocamera di livello professionale e una costruzione premium, il tutto a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-15-pro</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Problack-1.jpg?v=1780305681</imageURL>
-        <categories>Apple iPhone 15</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 15 Pro Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59292152136014</ID>
-                <sku/>
-                <price>619.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Bianco</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15824536371534</ID>
         <name>Samsung Galaxy S23 Ultra Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S23 Ultra ricondizionato &lt;/strong&gt;– S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Samsung Galaxy S23 Ultra ricondizionato – S Pen integrata, fotocamera da 200 MP e chip Snapdragon 8 Gen 2 per il flagship definitivo del 2023 Scopri il Samsung Galaxy S23 Ultra ricondizionato: il top di gamma Samsung del 2023 con S Pen integrata, fotocamera principale da 200 MP, chip Snapdragon 8 Gen 2 ottimizzato per Samsung e display Dynamic AMOLED 2X da 6,8 pollici. Certificato e testato, offre il massimo in termini di produttività, fotografia e prestazioni, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -409,17 +384,6 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy S22 Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59759882273102</ID>
-                <sku/>
-                <price>269.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Bora Purple</color>
-                <memoria>128GB</memoria>
-            </variant>
             <variant>
                 <ID>59759882404174</ID>
                 <sku/>
@@ -939,17 +903,6 @@
         <model>Apple iPhone 13 Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59286914466126</ID>
-                <sku/>
-                <price>419.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Rosa</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
                 <ID>59871482675534</ID>
                 <sku/>
                 <price>419.00</price>
@@ -959,17 +912,6 @@
                 <sale>No</sale>
                 <color>Rosso</color>
                 <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757521797454</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu</color>
-                <memoria>128GB</memoria>
             </variant>
         </variants>
     </product>
