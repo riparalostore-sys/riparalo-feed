@@ -21,6 +21,17 @@
                 <color>Titanio Sabbia</color>
                 <memoria>256GB</memoria>
             </variant>
+            <variant>
+                <ID>59695428731214</ID>
+                <sku/>
+                <price>869.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Naturale</color>
+                <memoria>256GB</memoria>
+            </variant>
         </variants>
     </product>
     <product>
@@ -102,28 +113,6 @@
         <model>Apple iPhone 13 Pro Max Ricondizionato</model>
         <variants>
             <variant>
-                <ID>59287199482190</ID>
-                <sku/>
-                <price>519.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Oro</color>
-                <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59287199973710</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Grafite</color>
-                <memoria>128GB</memoria>
-            </variant>
-            <variant>
                 <ID>59287200072014</ID>
                 <sku/>
                 <price>519.00</price>
@@ -144,17 +133,6 @@
                 <sale>No</sale>
                 <color>Azzurro Sierra</color>
                 <memoria>256GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757523140942</ID>
-                <sku/>
-                <price>469.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Azzurro Sierra</color>
-                <memoria>128GB</memoria>
             </variant>
         </variants>
     </product>
@@ -317,6 +295,17 @@
         <model>Samsung Galaxy S23 Ultra Ricondizionato</model>
         <variants>
             <variant>
+                <ID>59637130920270</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Phantom</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
                 <ID>59695542239566</ID>
                 <sku/>
                 <price>519.00</price>
@@ -385,6 +374,28 @@
         <model>Samsung Galaxy S22 Ricondizionato</model>
         <variants>
             <variant>
+                <ID>59759882436942</ID>
+                <sku/>
+                <price>269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Phantom</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
+                <ID>59759882273102</ID>
+                <sku/>
+                <price>269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Bora Purple</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
                 <ID>59759882404174</ID>
                 <sku/>
                 <price>269.00</price>
@@ -395,28 +406,16 @@
                 <color>Pink Gold</color>
                 <memoria>128GB</memoria>
             </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>16368339452238</ID>
-        <name>Apple MacBook Pro 16" M3 Pro Apple M3 Pro Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple MacBook Pro 16" M3 Pro ricondizionato &lt;/strong&gt;– Chip M3 Pro 12-core, display Liquid Retina XDR e fino a 22 ore di autonomia Scopri l'Apple MacBook Pro 16" M3 Pro ricondizionato: una workstation portatile certificata e testata, pensata per creativi, sviluppatori e professionisti che vogliono prestazioni senza compromessi. Il chip Apple M3 Pro a 3 nm con CPU 12-core e GPU 18-core gestisce i carichi più pesanti. Lo spettacolare display Liquid Retina XDR da 16,2 pollici con ProMotion e la batteria fino a 22 ore lo rendono uno dei portatili più completi di sempre, a un prezzo conveniente e in un acquisto più sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/applemacbook-pro-16-m3-pro-apple-m3-pro</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/macbookpro16smsilver-1.jpg?v=1797426606</imageURL>
-        <categories>MacBook</categories>
-        <brand>Riparalo Store</brand>
-        <model>Apple MacBook Pro 16" M3 Pro Apple M3 Pro Ricondizionato</model>
-        <variants>
             <variant>
-                <ID>62163978715470</ID>
+                <ID>59759882535246</ID>
                 <sku/>
-                <price>1609.00</price>
+                <price>269.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
-                <color>Argento</color>
-                <memoria>512GB</memoria>
+                <color>Phantom White</color>
+                <memoria>128GB</memoria>
             </variant>
         </variants>
     </product>
@@ -632,17 +631,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Nero</color>
-                <memoria>512GB</memoria>
-            </variant>
-            <variant>
-                <ID>59757538476366</ID>
-                <sku/>
-                <price>669.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Blu</color>
                 <memoria>512GB</memoria>
             </variant>
             <variant>
@@ -902,6 +890,17 @@
         <brand>Apple</brand>
         <model>Apple iPhone 13 Ricondizionato</model>
         <variants>
+            <variant>
+                <ID>59286914466126</ID>
+                <sku/>
+                <price>419.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Rosa</color>
+                <memoria>256GB</memoria>
+            </variant>
             <variant>
                 <ID>59871482675534</ID>
                 <sku/>
