@@ -1,6 +1,133 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <products>
     <product>
+        <ID>15837633741134</ID>
+        <name>Samsung Galaxy A54 5G Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy A54 5G ricondizionato &lt;/strong&gt;– Display Super AMOLED da 6,4 pollici, chip Exynos 1380 e fotocamera da 50 MP con OIS per la fascia media del 2023Scopri il Samsung Galaxy A54 5G ricondizionato: lo smartphone Android di fascia media del 2023 con display Super AMOLED da 6,4 pollici con frequenza di aggiornamento a 120Hz, chip Exynos 1380, tripla fotocamera con sensore principale da 50 MP con stabilizzazione ottica e batteria da 5.000 mAh. Certificato e testato, rappresenta uno dei migliori rapporti qualità-prezzo nella sua categoria, disponibile a un prezzo ancora più conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-a54-5g</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/A54lime-1.jpg?v=1796821547</imageURL>
+        <categories>Samsung Galaxy A54</categories>
+        <brand>Samsung</brand>
+        <model>Samsung Galaxy A54 5G Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59710316446030</ID>
+                <sku/>
+                <price>199.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Grafite</color>
+                <memoria>128GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15837633347918</ID>
+        <name>Samsung Galaxy A34 Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy A34 5G ricondizionato&lt;/strong&gt; – Display Super AMOLED da 6,6 pollici, chip Dimensity 1080 e tripla fotocamera da 48 MP per la fascia media del 2023 Scopri il Samsung Galaxy A34 5G ricondizionato: lo smartphone Android di fascia media del 2023 con display Super AMOLED da 6,6 pollici con frequenza di aggiornamento a 120Hz e luminosità fino a 1000 nit, chip MediaTek Dimensity 1080, tripla fotocamera con sensore principale da 48 MP con stabilizzazione ottica e batteria da 5.000 mAh. Certificato e testato, offre un ottimo equilibrio tra design, prestazioni e autonomia a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/samsung-galaxy-a34</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/GalaxyA34argento-1.jpg?v=1794837314</imageURL>
+        <categories>Samsung Galaxy A34</categories>
+        <brand>Samsung</brand>
+        <model>Samsung Galaxy A34 Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>62495352160590</ID>
+                <sku/>
+                <price>249.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Grafite</color>
+                <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15738142359886</ID>
+        <name>Apple iPhone 15 Pro Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 Pro ricondizionato&lt;/strong&gt; – Titanio, USB-C e chip A17 Pro per il massimo delle prestazioni Apple.&lt;/p&gt;
+&lt;p&gt;Scopri l'Apple iPhone 15 Pro ricondizionato: il primo iPhone realizzato in titanio di grado aerospaziale, con il rivoluzionario chip A17 Pro, il tasto Azione personalizzabile e il connettore USB-C con supporto USB 3.&lt;/p&gt;
+&lt;p&gt;Certificato e testato, offre prestazioni da console di gioco, un sistema fotografico a tripla fotocamera di livello professionale e una costruzione premium, il tutto a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/apple-iphone-15-pro</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Problack-1.jpg?v=1780305681</imageURL>
+        <categories>Apple iPhone 15</categories>
+        <brand>Apple</brand>
+        <model>Apple iPhone 15 Pro Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59305024192846</ID>
+                <sku/>
+                <price>719.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Nero</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59292152037710</ID>
+                <sku/>
+                <price>719.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Blu</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59292151906638</ID>
+                <sku/>
+                <price>719.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Naturale</color>
+                <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15738144850254</ID>
+        <name>Apple iPhone 15 Pro Max Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 15 Pro Max ricondizionato&lt;/strong&gt; – Titanio, zoom ottico 5x e chip A17 Pro per l'iPhone più avanzato di sempre Scopri l'Apple iPhone 15 Pro Max ricondizionato: il top di gamma assoluto della lineup Apple 2023, con scocca in titanio di grado aerospaziale, il potente chip A17 Pro, il teleobiettivo con zoom ottico 5x esclusivo e il connettore USB-C con supporto USB 3. Certificato e testato, offre il massimo in termini di fotografia, prestazioni e autonomia, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/apple-iphone-15-pro-max</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone15Promaxtitaniobianco-1.jpg?v=1780306992</imageURL>
+        <categories>Apple iPhone 15</categories>
+        <brand>Apple</brand>
+        <model>Apple iPhone 15 Pro Max Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59287827022158</ID>
+                <sku/>
+                <price>769.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Naturale</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59292147548494</ID>
+                <sku/>
+                <price>769.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Blu</color>
+                <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
         <ID>15851056562510</ID>
         <name>Samsung Galaxy S25 Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Samsung Galaxy S25 ricondizionato&lt;/strong&gt; – Intelligenza artificiale avanzata e prestazioni flagship a prezzo accessibileSamsung Galaxy S25 ricondizionato – Intelligenza artificiale avanzata e prestazioni flagship a prezzo accessibile Scopri il Samsung Galaxy S25 ricondizionato: lo smartphone Android di punta del 2025, dotato del potente chip Snapdragon 8 Elite, Galaxy AI per funzionalità di intelligenza artificiale avanzate e un display Dynamic AMOLED 2X da 6,2 pollici. Certificato e testato, rappresenta il top della tecnologia Samsung disponibile a un prezzo conveniente e in ottica sostenibile. &lt;/p&gt;</description>
@@ -87,29 +214,6 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Crema</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15738116637006</ID>
-        <name>Apple iPhone 14 Pro Max Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 14 Pro Max ricondizionato&lt;/strong&gt; – Il top di gamma Apple con display Always-On e autonomia record Scopri l'Apple iPhone 14 Pro Max ricondizionato: lo smartphone Apple più grande e autonomo della gamma 14 Pro, con Dynamic Island, display Always-On ProMotion da 6,7 pollici, fotocamera principale da 48 MP e chip A16 Bionic. Certificato e testato, rappresenta il massimo della tecnologia Apple disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-14-pro-max</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone14Promaxsilver-1.jpg?v=1780319784</imageURL>
-        <categories>Apple iPhone 14</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 14 Pro Max Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59757525303630</ID>
-                <sku/>
-                <price>539.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Viola Scuro</color>
                 <memoria>128GB</memoria>
             </variant>
         </variants>
@@ -239,29 +343,6 @@
         </variants>
     </product>
     <product>
-        <ID>15729133453646</ID>
-        <name>Apple iPhone 13 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 13 ricondizionato &lt;/strong&gt;– Prestazioni top a prezzo accessibile Scopri l'Apple iPhone 13 ricondizionato: un dispositivo certificato e testato, perfetto per chi vuole uno smartphone Apple di fascia alta a un prezzo conveniente. Con il potente chip A15 Bionic, un display Super Retina XDR da 6,1 pollici e un sistema fotografico avanzato, l'iPhone 13 ricondizionato garantisce un'esperienza d'uso fluida, affidabile e sostenibile. &lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-13</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone13white-1.jpg?v=1780315989</imageURL>
-        <categories>Apple iPhone 13</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 13 Ricondizionato</model>
-        <variants>
-            <variant>
-                <ID>59757521797454</ID>
-                <sku/>
-                <price>369.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Blu</color>
-                <memoria>128GB</memoria>
-            </variant>
-        </variants>
-    </product>
-    <product>
         <ID>15837627351374</ID>
         <name>Apple iPhone 16 Plus Ricondizionato Premium - Batteria Nuova</name>
         <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 16 Plus ricondizionato &lt;/strong&gt;– Il grande display da 6,7 pollici con chip A18, Dynamic Island e autonomia record nella gamma iPhone 16 standard Scopri l'Apple iPhone 16 Plus ricondizionato: il modello dal grande formato della gamma iPhone 16, con display Super Retina XDR OLED da 6,7 pollici, chip A18, tasto Controllo fotocamera, Dynamic Island e la migliore autonomia mai offerta da un iPhone standard. Certificato e testato, è la scelta ideale per chi vuole un iPhone con grande schermo e lunga autonomia senza passare alla gamma Pro, disponibile a un prezzo conveniente e in ottica sostenibile.&lt;/p&gt;</description>
@@ -293,27 +374,15 @@
                 <color>Rosa</color>
                 <memoria>128GB</memoria>
             </variant>
-        </variants>
-    </product>
-    <product>
-        <ID>15755923521870</ID>
-        <name>Apple iPhone 16 Ricondizionato Premium - Batteria Nuova</name>
-        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone 16 ricondizionato &lt;/strong&gt;– Il primo iPhone progettato per Apple Intelligence con chip A18 e fotocamera con tasto Controllo fotocamera Scopri l'Apple iPhone 16 ricondizionato: il primo iPhone nativamente progettato per Apple Intelligence, con il nuovo chip A18, il rivoluzionario tasto Controllo fotocamera, il tasto Azione personalizzabile e un sistema fotografico avanzato con fusione audio video. Certificato e testato dai nostri tecnici, rappresenta l'ingresso nella nuova era dell'intelligenza artificiale Apple, disponibile a un prezzo conveniente e in ottica sostenibile. &lt;/p&gt;</description>
-        <productURL>https://www.riparalo.com/products/apple-iphone-16</productURL>
-        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhone16black-1.jpg?v=1780310117</imageURL>
-        <categories>Apple iPhone 16</categories>
-        <brand>Apple</brand>
-        <model>Apple iPhone 16 Ricondizionato</model>
-        <variants>
             <variant>
-                <ID>59358571888974</ID>
+                <ID>59711175622990</ID>
                 <sku/>
-                <price>619.00</price>
+                <price>669.00</price>
                 <fromPrice/>
                 <stock>1</stock>
                 <discount/>
                 <sale>No</sale>
-                <color>Blu Oltremare</color>
+                <color>Bianco</color>
                 <memoria>128GB</memoria>
             </variant>
         </variants>
@@ -362,6 +431,17 @@
         <brand>Apple</brand>
         <model>Apple iPhone 14 Ricondizionato</model>
         <variants>
+            <variant>
+                <ID>59757523337550</ID>
+                <sku/>
+                <price>469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Galassia</color>
+                <memoria>256GB</memoria>
+            </variant>
             <variant>
                 <ID>59287582015822</ID>
                 <sku/>
@@ -416,6 +496,17 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Titanio Sabbia</color>
+                <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>59695428731214</ID>
+                <sku/>
+                <price>869.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Naturale</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
@@ -624,6 +715,17 @@
         <model>Samsung Galaxy S22 Ricondizionato</model>
         <variants>
             <variant>
+                <ID>59759882436942</ID>
+                <sku/>
+                <price>269.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Nero Phantom</color>
+                <memoria>128GB</memoria>
+            </variant>
+            <variant>
                 <ID>59759882273102</ID>
                 <sku/>
                 <price>269.00</price>
@@ -657,6 +759,17 @@
         <brand>Samsung</brand>
         <model>Samsung Galaxy S25 Ultra Ricondizionato</model>
         <variants>
+            <variant>
+                <ID>59757543883086</ID>
+                <sku/>
+                <price>769.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Titanio Grigio</color>
+                <memoria>256GB</memoria>
+            </variant>
             <variant>
                 <ID>59757543653710</ID>
                 <sku/>
@@ -748,6 +861,17 @@
         <model>Apple iPhone 17 Pro Max Ricondizionato</model>
         <variants>
             <variant>
+                <ID>59871502631246</ID>
+                <sku/>
+                <price>1469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Argento</color>
+                <memoria>512GB</memoria>
+            </variant>
+            <variant>
                 <ID>59956215972174</ID>
                 <sku/>
                 <price>1269.00</price>
@@ -757,6 +881,17 @@
                 <sale>No</sale>
                 <color>Arancione Cosmico</color>
                 <memoria>256GB</memoria>
+            </variant>
+            <variant>
+                <ID>60935905902926</ID>
+                <sku/>
+                <price>1469.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Blu Intenso</color>
+                <memoria>512GB</memoria>
             </variant>
         </variants>
     </product>
@@ -1126,6 +1261,29 @@
                 <discount/>
                 <sale>No</sale>
                 <color>Bianco Nuvola</color>
+                <memoria>256GB</memoria>
+            </variant>
+        </variants>
+    </product>
+    <product>
+        <ID>15837628793166</ID>
+        <name>Apple iPhone X Ricondizionato Premium - Batteria Nuova</name>
+        <description>&lt;p&gt;&lt;strong&gt;Condizioni Premium (grado Best Prime) · Batteria nuova al 100% · Garanzia 24 mesi · Spedizione Express gratuita e tracciata in 24/72 ore&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Apple iPhone X ricondizionato&lt;/strong&gt; – Il primo iPhone con display OLED all-screen e Face ID che ha rivoluzionato il design Apple Scopri l'Apple iPhone X ricondizionato: lo smartphone che nel 2017 ha ridefinito il concetto di iPhone, introducendo per la prima volta il display Super Retina OLED all-screen senza tasto Home, il riconoscimento facciale Face ID e il chip A11 Bionic. Certificato e testato, rappresenta un pezzo di storia tecnologica ancora oggi valido per chi cerca un iPhone iconico a un prezzo davvero accessibile e in ottica sostenibile.&lt;/p&gt;</description>
+        <productURL>https://www.riparalo.com/products/apple-iphone-x</productURL>
+        <imageURL>https://cdn.shopify.com/s/files/1/1018/2957/4990/files/iPhoneXgrigio-1.jpg?v=1780471853</imageURL>
+        <categories>Apple iPhone X</categories>
+        <brand>Apple</brand>
+        <model>Apple iPhone X Ricondizionato</model>
+        <variants>
+            <variant>
+                <ID>59710878384462</ID>
+                <sku/>
+                <price>119.00</price>
+                <fromPrice/>
+                <stock>1</stock>
+                <discount/>
+                <sale>No</sale>
+                <color>Argento</color>
                 <memoria>256GB</memoria>
             </variant>
         </variants>
