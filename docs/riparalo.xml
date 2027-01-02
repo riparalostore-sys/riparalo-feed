@@ -80,17 +80,6 @@
                 <color>Titanio Blu</color>
                 <memoria>256GB</memoria>
             </variant>
-            <variant>
-                <ID>59292151906638</ID>
-                <sku/>
-                <price>719.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Titanio Naturale</color>
-                <memoria>256GB</memoria>
-            </variant>
         </variants>
     </product>
     <product>
@@ -295,17 +284,6 @@
         <brand>Apple</brand>
         <model>Apple iPhone 13 Mini Ricondizionato</model>
         <variants>
-            <variant>
-                <ID>59758271529294</ID>
-                <sku/>
-                <price>319.00</price>
-                <fromPrice/>
-                <stock>1</stock>
-                <discount/>
-                <sale>No</sale>
-                <color>Galassia</color>
-                <memoria>128GB</memoria>
-            </variant>
             <variant>
                 <ID>60659210387790</ID>
                 <sku/>
